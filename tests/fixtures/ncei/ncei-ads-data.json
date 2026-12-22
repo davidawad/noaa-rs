@@ -1,0 +1,7 @@
+{
+  "endpoint_id": "ncei.ads.data",
+  "service": "NCEI Access Data Service",
+  "sample": {
+    "results": []
+  }
+}

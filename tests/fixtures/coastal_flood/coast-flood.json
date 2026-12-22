@@ -1,0 +1,8 @@
+{
+  "endpoint_id": "coast.flood",
+  "service": "NOAA OCM coastal flood services",
+  "sample": {
+    "features": [],
+    "geometryType": "esriGeometryPoint"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "endpoint_id": "coops.data.daily_max_min",
+  "service": "CO-OPS Tides and Currents",
+  "sample": {
+    "data": [
+      {
+        "t": "2026-12-08",
+        "v": "1.234",
+        "f": "0,0,0,0"
+      }
+    ]
+  }
+}

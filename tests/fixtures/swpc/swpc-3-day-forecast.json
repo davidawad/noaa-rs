@@ -1,0 +1,14 @@
+{
+  "endpoint_id": "swpc.3-day-forecast",
+  "service": "SWPC space weather JSON",
+  "sample": [
+    [
+      "time_tag",
+      "value"
+    ],
+    [
+      "2026-01-01 00:00:00.000",
+      "1.2"
+    ]
+  ]
+}

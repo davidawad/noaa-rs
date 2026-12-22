@@ -1,0 +1,171 @@
+[
+  {
+    "id": "coast.flood",
+    "service": "NOAA OCM coastal flood services",
+    "method": "GET",
+    "path": "/arcgisdev/rest/services/FloodExposureMapper/CFEM_CoastalFloodHazardComposite/MapServer/export",
+    "params": [
+      "bbox",
+      "size",
+      "format",
+      "f"
+    ],
+    "auth": "none",
+    "cadence": "live; scenario data",
+    "output_shape": "ArcGIS map export metadata",
+    "terms": "Public NOAA data; cite NOAA Office for Coastal Management",
+    "example_params": {
+      "bbox": "-75,39,-74,40",
+      "size": "256,256",
+      "format": "png",
+      "f": "json"
+    }
+  },
+  {
+    "id": "coast.slr",
+    "service": "NOAA OCM sea level rise",
+    "method": "GET",
+    "path": "/arcgisdev/rest/services/dc_slr/Point_Layers/MapServer/{layer}/query",
+    "params": [
+      "layer",
+      "where",
+      "outFields",
+      "geometry",
+      "geometryType",
+      "spatialRel",
+      "inSR",
+      "outSR",
+      "f",
+      "returnGeometry"
+    ],
+    "auth": "none",
+    "cadence": "live; scenario data",
+    "output_shape": "ArcGIS FeatureSet JSON",
+    "terms": "Public NOAA data; cite NOAA Office for Coastal Management",
+    "example_params": {
+      "layer": 0,
+      "where": "1=1",
+      "outFields": "*",
+      "f": "json",
+      "returnGeometry": false
+    }
+  },
+  {
+    "id": "nowcoast.image.export",
+    "service": "nowCOAST GeoServer OGC",
+    "method": "GET",
+    "path": "/geoserver/ows",
+    "params": [
+      "service",
+      "version",
+      "request",
+      "layers",
+      "bbox",
+      "width",
+      "height",
+      "srs",
+      "format",
+      "transparent",
+      "styles",
+      "time"
+    ],
+    "auth": "none",
+    "cadence": "live; layer dependent",
+    "output_shape": "WMS map image",
+    "terms": "Public NOAA data; cite NOAA nowCOAST",
+    "example_params": {
+      "service": "WMS",
+      "version": "1.1.1",
+      "request": "GetMap",
+      "layers": "weather_radar:conus_base_reflectivity_mosaic",
+      "bbox": "-75,39,-74,40",
+      "width": 256,
+      "height": 256,
+      "srs": "EPSG:4326",
+      "format": "image/png",
+      "transparent": true,
+      "styles": ""
+    }
+  },
+  {
+    "id": "nowcoast.map.query",
+    "service": "nowCOAST GeoServer OGC",
+    "method": "GET",
+    "path": "/geoserver/ows",
+    "params": [
+      "service",
+      "version",
+      "request",
+      "layers",
+      "query_layers",
+      "bbox",
+      "width",
+      "height",
+      "srs",
+      "x",
+      "y",
+      "info_format",
+      "feature_count",
+      "time"
+    ],
+    "auth": "none",
+    "cadence": "live; layer dependent",
+    "output_shape": "WMS GetFeatureInfo response",
+    "terms": "Public NOAA data; cite NOAA nowCOAST",
+    "example_params": {
+      "service": "WMS",
+      "version": "1.1.1",
+      "request": "GetFeatureInfo",
+      "layers": "weather_radar:conus_base_reflectivity_mosaic",
+      "query_layers": "weather_radar:conus_base_reflectivity_mosaic",
+      "bbox": "-75,39,-74,40",
+      "width": 256,
+      "height": 256,
+      "srs": "EPSG:4326",
+      "x": 128,
+      "y": 128,
+      "info_format": "application/json",
+      "feature_count": 10
+    }
+  },
+  {
+    "id": "nowcoast.wms.capabilities",
+    "service": "nowCOAST GeoServer OGC",
+    "method": "GET",
+    "path": "/geoserver/ows",
+    "params": [
+      "service",
+      "request",
+      "version"
+    ],
+    "auth": "none",
+    "cadence": "live",
+    "output_shape": "WMS capabilities XML with current layers",
+    "terms": "Public NOAA data; cite NOAA nowCOAST",
+    "example_params": {
+      "service": "WMS",
+      "request": "GetCapabilities",
+      "version": "1.1.1"
+    }
+  },
+  {
+    "id": "nowcoast.wfs.capabilities",
+    "service": "nowCOAST GeoServer OGC",
+    "method": "GET",
+    "path": "/geoserver/ows",
+    "params": [
+      "service",
+      "request",
+      "version"
+    ],
+    "auth": "none",
+    "cadence": "live",
+    "output_shape": "WFS capabilities XML with current feature types",
+    "terms": "Public NOAA data; cite NOAA nowCOAST",
+    "example_params": {
+      "service": "WFS",
+      "request": "GetCapabilities",
+      "version": "2.0.0"
+    }
+  }
+]

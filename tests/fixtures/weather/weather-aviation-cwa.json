@@ -1,0 +1,18 @@
+{
+  "endpoint_id": "weather.aviation.cwa",
+  "service": "api.weather.gov",
+  "request_path": "/aviation/cwsus/{cwsu_id}/cwas/{date}/{sequence}",
+  "output_shape": "CWA",
+  "sample": {
+    "@context": [
+      "https://geojson.org/geojson-ld/geojson-context.jsonld"
+    ],
+    "id": "https://api.weather.gov/example/synthetic",
+    "type": "Feature",
+    "geometry": null,
+    "properties": {
+      "id": "synthetic-1",
+      "name": "Synthetic NOAA/NWS observation"
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "endpoint_id": "coops.metadata.portsplots",
+  "service": "CO-OPS Metadata API",
+  "sample": {
+    "count": 1,
+    "stationList": [
+      {
+        "id": "8518750",
+        "name": "The Battery",
+        "lat": 40.7,
+        "lng": -74.0,
+        "state": "NY"
+      }
+    ]
+  }
+}

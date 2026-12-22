@@ -1,0 +1,18 @@
+{
+  "endpoint_id": "weather.radar.server",
+  "service": "api.weather.gov",
+  "request_path": "/radar/servers/{id}",
+  "output_shape": "RadarServer",
+  "sample": {
+    "@context": [
+      "https://geojson.org/geojson-ld/geojson-context.jsonld"
+    ],
+    "id": "https://api.weather.gov/example/synthetic",
+    "type": "Feature",
+    "geometry": null,
+    "properties": {
+      "id": "synthetic-1",
+      "name": "Synthetic NOAA/NWS observation"
+    }
+  }
+}

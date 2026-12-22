@@ -1,0 +1,952 @@
+[
+  {
+    "id": "ncei.ads.data",
+    "service": "NCEI Access Data Service",
+    "method": "GET",
+    "path": "/access/services/data/v1",
+    "params": [
+      "dataset",
+      "stations",
+      "startDate",
+      "endDate",
+      "dataTypes",
+      "format",
+      "units",
+      "includeAttributes",
+      "includeStationName",
+      "includeStationLocation",
+      "includeLatLon",
+      "bbox"
+    ],
+    "auth": "none",
+    "cadence": "live",
+    "output_shape": "CSV, JSON, or requested format",
+    "terms": "Public NOAA data; cite dataset and NOAA NCEI",
+    "param_schema": {
+      "dataset": {
+        "type": "string",
+        "required": true,
+        "default": null
+      },
+      "stations": {
+        "type": "string",
+        "required": false,
+        "default": null
+      },
+      "startDate": {
+        "type": "string",
+        "required": true,
+        "default": null
+      },
+      "endDate": {
+        "type": "string",
+        "required": true,
+        "default": null
+      },
+      "dataTypes": {
+        "type": "string",
+        "required": false,
+        "default": null
+      },
+      "format": {
+        "type": "string",
+        "required": false,
+        "default": null
+      },
+      "units": {
+        "type": "string",
+        "required": false,
+        "default": null
+      },
+      "includeAttributes": {
+        "type": "boolean",
+        "required": false,
+        "default": false
+      },
+      "includeStationName": {
+        "type": "boolean",
+        "required": false,
+        "default": false
+      },
+      "includeStationLocation": {
+        "type": "boolean",
+        "required": false,
+        "default": false
+      },
+      "includeLatLon": {
+        "type": "boolean",
+        "required": false,
+        "default": false
+      },
+      "bbox": {
+        "type": "string",
+        "required": false,
+        "default": null
+      }
+    },
+    "example_params": {
+      "dataset": "daily-summaries",
+      "stations": "USW00014734",
+      "startDate": "2024-01-01",
+      "endDate": "2024-01-02",
+      "format": "json"
+    }
+  },
+  {
+    "id": "ncei.cdo.data",
+    "service": "NCEI CDO v2",
+    "method": "GET",
+    "path": "/data",
+    "params": [
+      "datasetid",
+      "datatypeid",
+      "stationid",
+      "locationid",
+      "startdate",
+      "enddate",
+      "units",
+      "limit",
+      "offset",
+      "includemetadata"
+    ],
+    "auth": "header:token: NOAA_CDO_TOKEN",
+    "cadence": "live",
+    "output_shape": "JSON observations",
+    "terms": "Public NOAA data; cite dataset and NOAA NCEI",
+    "param_schema": {
+      "datasetid": {
+        "type": "string",
+        "required": true,
+        "default": null
+      },
+      "datatypeid": {
+        "type": "string",
+        "required": false,
+        "default": null
+      },
+      "stationid": {
+        "type": "string",
+        "required": false,
+        "default": null
+      },
+      "locationid": {
+        "type": "string",
+        "required": false,
+        "default": null
+      },
+      "startdate": {
+        "type": "string",
+        "required": true,
+        "default": null
+      },
+      "enddate": {
+        "type": "string",
+        "required": true,
+        "default": null
+      },
+      "units": {
+        "type": "string",
+        "required": false,
+        "default": null
+      },
+      "limit": {
+        "type": "integer",
+        "required": false,
+        "default": 25
+      },
+      "offset": {
+        "type": "integer",
+        "required": false,
+        "default": 0
+      },
+      "includemetadata": {
+        "type": "boolean",
+        "required": false,
+        "default": false
+      }
+    },
+    "example_params": {
+      "datasetid": "GHCND",
+      "stationid": "GHCND:USW00094789",
+      "startdate": "today-16d",
+      "enddate": "today-14d",
+      "limit": 2
+    }
+  },
+  {
+    "id": "ncei.cdo.datacategories",
+    "service": "NCEI CDO v2",
+    "method": "GET",
+    "path": "/datacategories",
+    "params": [
+      "id",
+      "datasetid",
+      "datatypeid",
+      "locationid",
+      "startdate",
+      "enddate",
+      "sortfield",
+      "sortorder",
+      "limit",
+      "offset",
+      "*"
+    ],
+    "auth": "header:token: NOAA_CDO_TOKEN",
+    "cadence": "live",
+    "output_shape": "JSON datacategories collection",
+    "terms": "Public NOAA data; cite dataset and NOAA NCEI",
+    "param_schema": {
+      "id": {
+        "type": "string",
+        "required": false,
+        "default": null
+      },
+      "datasetid": {
+        "type": "string",
+        "required": false,
+        "default": null
+      },
+      "datatypeid": {
+        "type": "string",
+        "required": false,
+        "default": null
+      },
+      "locationid": {
+        "type": "string",
+        "required": false,
+        "default": null
+      },
+      "startdate": {
+        "type": "string",
+        "required": false,
+        "default": null
+      },
+      "enddate": {
+        "type": "string",
+        "required": false,
+        "default": null
+      },
+      "sortfield": {
+        "type": "string",
+        "required": false,
+        "default": null
+      },
+      "sortorder": {
+        "type": "string",
+        "required": false,
+        "default": null
+      },
+      "limit": {
+        "type": "integer",
+        "required": false,
+        "default": 25
+      },
+      "offset": {
+        "type": "integer",
+        "required": false,
+        "default": 0
+      },
+      "*": {
+        "type": "boolean",
+        "required": false,
+        "default": false
+      }
+    },
+    "example_params": {
+      "limit": 1
+    }
+  },
+  {
+    "id": "ncei.cdo.datacategories.by-id",
+    "service": "NCEI CDO v2",
+    "method": "GET",
+    "path": "/datacategories/{id}",
+    "params": [
+      "id"
+    ],
+    "auth": "header:token: NOAA_CDO_TOKEN",
+    "cadence": "live",
+    "output_shape": "JSON CDO resource metadata",
+    "terms": "Key required by NCEI; cite NOAA and dataset",
+    "param_schema": {
+      "id": {
+        "type": "string",
+        "required": true,
+        "default": null
+      }
+    },
+    "example_params": {
+      "id": "TEMP"
+    }
+  },
+  {
+    "id": "ncei.cdo.datasets",
+    "service": "NCEI CDO v2",
+    "method": "GET",
+    "path": "/datasets",
+    "params": [
+      "limit",
+      "offset",
+      "sortfield",
+      "sortorder",
+      "datatypeid",
+      "locationid",
+      "startdate",
+      "enddate"
+    ],
+    "auth": "header:token: NOAA_CDO_TOKEN",
+    "cadence": "live",
+    "output_shape": "JSON dataset collection",
+    "terms": "Public NOAA data; cite dataset and NOAA NCEI",
+    "param_schema": {
+      "limit": {
+        "type": "integer",
+        "required": false,
+        "default": 25
+      },
+      "offset": {
+        "type": "integer",
+        "required": false,
+        "default": 0
+      },
+      "sortfield": {
+        "type": "string",
+        "required": false,
+        "default": null
+      },
+      "sortorder": {
+        "type": "string",
+        "required": false,
+        "default": null
+      },
+      "datatypeid": {
+        "type": "string",
+        "required": false,
+        "default": null
+      },
+      "locationid": {
+        "type": "string",
+        "required": false,
+        "default": null
+      },
+      "startdate": {
+        "type": "string",
+        "required": false,
+        "default": null
+      },
+      "enddate": {
+        "type": "string",
+        "required": false,
+        "default": null
+      }
+    },
+    "example_params": {
+      "limit": 1
+    }
+  },
+  {
+    "id": "ncei.cdo.datasets.by-id",
+    "service": "NCEI CDO v2",
+    "method": "GET",
+    "path": "/datasets/{id}",
+    "params": [
+      "id"
+    ],
+    "auth": "header:token: NOAA_CDO_TOKEN",
+    "cadence": "live",
+    "output_shape": "JSON CDO resource metadata",
+    "terms": "Key required by NCEI; cite NOAA and dataset",
+    "param_schema": {
+      "id": {
+        "type": "string",
+        "required": true,
+        "default": null
+      }
+    },
+    "example_params": {
+      "id": "GHCND"
+    }
+  },
+  {
+    "id": "ncei.cdo.datatypes",
+    "service": "NCEI CDO v2",
+    "method": "GET",
+    "path": "/datatypes",
+    "params": [
+      "id",
+      "datasetid",
+      "datatypeid",
+      "locationid",
+      "startdate",
+      "enddate",
+      "sortfield",
+      "sortorder",
+      "limit",
+      "offset",
+      "*"
+    ],
+    "auth": "header:token: NOAA_CDO_TOKEN",
+    "cadence": "live",
+    "output_shape": "JSON datatypes collection",
+    "terms": "Public NOAA data; cite dataset and NOAA NCEI",
+    "param_schema": {
+      "id": {
+        "type": "string",
+        "required": false,
+        "default": null
+      },
+      "datasetid": {
+        "type": "string",
+        "required": false,
+        "default": null
+      },
+      "datatypeid": {
+        "type": "string",
+        "required": false,
+        "default": null
+      },
+      "locationid": {
+        "type": "string",
+        "required": false,
+        "default": null
+      },
+      "startdate": {
+        "type": "string",
+        "required": false,
+        "default": null
+      },
+      "enddate": {
+        "type": "string",
+        "required": false,
+        "default": null
+      },
+      "sortfield": {
+        "type": "string",
+        "required": false,
+        "default": null
+      },
+      "sortorder": {
+        "type": "string",
+        "required": false,
+        "default": null
+      },
+      "limit": {
+        "type": "integer",
+        "required": false,
+        "default": 25
+      },
+      "offset": {
+        "type": "integer",
+        "required": false,
+        "default": 0
+      },
+      "*": {
+        "type": "boolean",
+        "required": false,
+        "default": false
+      }
+    },
+    "example_params": {
+      "limit": 1
+    }
+  },
+  {
+    "id": "ncei.cdo.datatypes.by-id",
+    "service": "NCEI CDO v2",
+    "method": "GET",
+    "path": "/datatypes/{id}",
+    "params": [
+      "id"
+    ],
+    "auth": "header:token: NOAA_CDO_TOKEN",
+    "cadence": "live",
+    "output_shape": "JSON CDO resource metadata",
+    "terms": "Key required by NCEI; cite NOAA and dataset",
+    "param_schema": {
+      "id": {
+        "type": "string",
+        "required": true,
+        "default": null
+      }
+    },
+    "example_params": {
+      "id": "TMAX"
+    }
+  },
+  {
+    "id": "ncei.cdo.locationcategories",
+    "service": "NCEI CDO v2",
+    "method": "GET",
+    "path": "/locationcategories",
+    "params": [
+      "id",
+      "datasetid",
+      "datatypeid",
+      "locationid",
+      "startdate",
+      "enddate",
+      "sortfield",
+      "sortorder",
+      "limit",
+      "offset",
+      "*"
+    ],
+    "auth": "header:token: NOAA_CDO_TOKEN",
+    "cadence": "live",
+    "output_shape": "JSON locationcategories collection",
+    "terms": "Public NOAA data; cite dataset and NOAA NCEI",
+    "param_schema": {
+      "id": {
+        "type": "string",
+        "required": false,
+        "default": null
+      },
+      "datasetid": {
+        "type": "string",
+        "required": false,
+        "default": null
+      },
+      "datatypeid": {
+        "type": "string",
+        "required": false,
+        "default": null
+      },
+      "locationid": {
+        "type": "string",
+        "required": false,
+        "default": null
+      },
+      "startdate": {
+        "type": "string",
+        "required": false,
+        "default": null
+      },
+      "enddate": {
+        "type": "string",
+        "required": false,
+        "default": null
+      },
+      "sortfield": {
+        "type": "string",
+        "required": false,
+        "default": null
+      },
+      "sortorder": {
+        "type": "string",
+        "required": false,
+        "default": null
+      },
+      "limit": {
+        "type": "integer",
+        "required": false,
+        "default": 25
+      },
+      "offset": {
+        "type": "integer",
+        "required": false,
+        "default": 0
+      },
+      "*": {
+        "type": "boolean",
+        "required": false,
+        "default": false
+      }
+    },
+    "example_params": {
+      "limit": 1
+    }
+  },
+  {
+    "id": "ncei.cdo.locationcategories.by-id",
+    "service": "NCEI CDO v2",
+    "method": "GET",
+    "path": "/locationcategories/{id}",
+    "params": [
+      "id"
+    ],
+    "auth": "header:token: NOAA_CDO_TOKEN",
+    "cadence": "live",
+    "output_shape": "JSON CDO resource metadata",
+    "terms": "Key required by NCEI; cite NOAA and dataset",
+    "param_schema": {
+      "id": {
+        "type": "string",
+        "required": true,
+        "default": null
+      }
+    },
+    "example_params": {
+      "id": "ST"
+    }
+  },
+  {
+    "id": "ncei.cdo.locations",
+    "service": "NCEI CDO v2",
+    "method": "GET",
+    "path": "/locations",
+    "params": [
+      "id",
+      "datasetid",
+      "datatypeid",
+      "locationid",
+      "startdate",
+      "enddate",
+      "sortfield",
+      "sortorder",
+      "limit",
+      "offset",
+      "*"
+    ],
+    "auth": "header:token: NOAA_CDO_TOKEN",
+    "cadence": "live",
+    "output_shape": "JSON locations collection",
+    "terms": "Public NOAA data; cite dataset and NOAA NCEI",
+    "param_schema": {
+      "id": {
+        "type": "string",
+        "required": false,
+        "default": null
+      },
+      "datasetid": {
+        "type": "string",
+        "required": false,
+        "default": null
+      },
+      "datatypeid": {
+        "type": "string",
+        "required": false,
+        "default": null
+      },
+      "locationid": {
+        "type": "string",
+        "required": false,
+        "default": null
+      },
+      "startdate": {
+        "type": "string",
+        "required": false,
+        "default": null
+      },
+      "enddate": {
+        "type": "string",
+        "required": false,
+        "default": null
+      },
+      "sortfield": {
+        "type": "string",
+        "required": false,
+        "default": null
+      },
+      "sortorder": {
+        "type": "string",
+        "required": false,
+        "default": null
+      },
+      "limit": {
+        "type": "integer",
+        "required": false,
+        "default": 25
+      },
+      "offset": {
+        "type": "integer",
+        "required": false,
+        "default": 0
+      },
+      "*": {
+        "type": "boolean",
+        "required": false,
+        "default": false
+      }
+    },
+    "example_params": {
+      "limit": 1
+    }
+  },
+  {
+    "id": "ncei.cdo.locations.by-id",
+    "service": "NCEI CDO v2",
+    "method": "GET",
+    "path": "/locations/{id}",
+    "params": [
+      "id"
+    ],
+    "auth": "header:token: NOAA_CDO_TOKEN",
+    "cadence": "live",
+    "output_shape": "JSON CDO resource metadata",
+    "terms": "Key required by NCEI; cite NOAA and dataset",
+    "param_schema": {
+      "id": {
+        "type": "string",
+        "required": true,
+        "default": null
+      }
+    },
+    "example_params": {
+      "id": "FIPS:34"
+    }
+  },
+  {
+    "id": "ncei.cdo.stations",
+    "service": "NCEI CDO v2",
+    "method": "GET",
+    "path": "/stations",
+    "params": [
+      "id",
+      "datasetid",
+      "datatypeid",
+      "locationid",
+      "startdate",
+      "enddate",
+      "sortfield",
+      "sortorder",
+      "limit",
+      "offset",
+      "*"
+    ],
+    "auth": "header:token: NOAA_CDO_TOKEN",
+    "cadence": "live",
+    "output_shape": "JSON stations collection",
+    "terms": "Public NOAA data; cite dataset and NOAA NCEI",
+    "param_schema": {
+      "id": {
+        "type": "string",
+        "required": false,
+        "default": null
+      },
+      "datasetid": {
+        "type": "string",
+        "required": false,
+        "default": null
+      },
+      "datatypeid": {
+        "type": "string",
+        "required": false,
+        "default": null
+      },
+      "locationid": {
+        "type": "string",
+        "required": false,
+        "default": null
+      },
+      "startdate": {
+        "type": "string",
+        "required": false,
+        "default": null
+      },
+      "enddate": {
+        "type": "string",
+        "required": false,
+        "default": null
+      },
+      "sortfield": {
+        "type": "string",
+        "required": false,
+        "default": null
+      },
+      "sortorder": {
+        "type": "string",
+        "required": false,
+        "default": null
+      },
+      "limit": {
+        "type": "integer",
+        "required": false,
+        "default": 25
+      },
+      "offset": {
+        "type": "integer",
+        "required": false,
+        "default": 0
+      },
+      "*": {
+        "type": "boolean",
+        "required": false,
+        "default": false
+      }
+    },
+    "example_params": {
+      "limit": 1
+    }
+  },
+  {
+    "id": "ncei.cdo.stations.by-id",
+    "service": "NCEI CDO v2",
+    "method": "GET",
+    "path": "/stations/{id}",
+    "params": [
+      "id"
+    ],
+    "auth": "header:token: NOAA_CDO_TOKEN",
+    "cadence": "live",
+    "output_shape": "JSON CDO resource metadata",
+    "terms": "Key required by NCEI; cite NOAA and dataset",
+    "param_schema": {
+      "id": {
+        "type": "string",
+        "required": true,
+        "default": null
+      }
+    },
+    "example_params": {
+      "id": "GHCND:USW00094789"
+    }
+  },
+  {
+    "id": "ncei.search.data",
+    "service": "NCEI Access Data Service Search",
+    "method": "GET",
+    "path": "/access/services/search/v1/data",
+    "params": [
+      "dataset",
+      "startDate",
+      "endDate",
+      "bbox",
+      "extent",
+      "stations",
+      "limit",
+      "offset",
+      "format"
+    ],
+    "auth": "none",
+    "cadence": "live",
+    "output_shape": "JSON station and dataset search results",
+    "terms": "Public NOAA data; credit NOAA NCEI",
+    "param_schema": {
+      "dataset": {
+        "type": "string",
+        "required": false,
+        "default": null
+      },
+      "startDate": {
+        "type": "string",
+        "required": false,
+        "default": null
+      },
+      "endDate": {
+        "type": "string",
+        "required": false,
+        "default": null
+      },
+      "bbox": {
+        "type": "string",
+        "required": false,
+        "default": null
+      },
+      "extent": {
+        "type": "string",
+        "required": false,
+        "default": null
+      },
+      "stations": {
+        "type": "string",
+        "required": false,
+        "default": null
+      },
+      "limit": {
+        "type": "integer",
+        "required": false,
+        "default": null
+      },
+      "offset": {
+        "type": "integer",
+        "required": false,
+        "default": 0
+      },
+      "format": {
+        "type": "string",
+        "required": false,
+        "default": "json"
+      }
+    },
+    "example_params": {
+      "dataset": "daily-summaries",
+      "startDate": "2024-01-01",
+      "endDate": "2024-01-02",
+      "limit": 1
+    }
+  },
+  {
+    "id": "ncei.search.datasets",
+    "service": "NCEI Access Data Service Search",
+    "method": "GET",
+    "path": "/access/services/search/v1/datasets",
+    "params": [
+      "dataset",
+      "startDate",
+      "endDate",
+      "bbox",
+      "extent",
+      "text",
+      "keywords",
+      "available",
+      "limit",
+      "offset",
+      "format"
+    ],
+    "auth": "none",
+    "cadence": "live",
+    "output_shape": "JSON dataset search results",
+    "terms": "Public NCEI search metadata; credit NOAA NCEI",
+    "param_schema": {
+      "dataset": {
+        "type": "string",
+        "required": false,
+        "default": null
+      },
+      "startDate": {
+        "type": "string",
+        "required": false,
+        "default": null
+      },
+      "endDate": {
+        "type": "string",
+        "required": false,
+        "default": null
+      },
+      "bbox": {
+        "type": "string",
+        "required": false,
+        "default": null
+      },
+      "extent": {
+        "type": "string",
+        "required": false,
+        "default": null
+      },
+      "text": {
+        "type": "string",
+        "required": false,
+        "default": null
+      },
+      "keywords": {
+        "type": "string",
+        "required": false,
+        "default": null
+      },
+      "available": {
+        "type": "boolean",
+        "required": false,
+        "default": null
+      },
+      "limit": {
+        "type": "integer",
+        "required": false,
+        "default": null
+      },
+      "offset": {
+        "type": "integer",
+        "required": false,
+        "default": 0
+      },
+      "format": {
+        "type": "string",
+        "required": false,
+        "default": "json"
+      }
+    },
+    "example_params": {
+      "text": "daily summaries",
+      "limit": 1
+    }
+  }
+]

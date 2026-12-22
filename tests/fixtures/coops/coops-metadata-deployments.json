@@ -1,0 +1,15 @@
+{
+  "endpoint_id": "coops.metadata.deployments",
+  "service": "CO-OPS Metadata API",
+  "sample": {
+    "units": "meters",
+    "deploymentList": [
+      {
+        "deployed": "2026-01-01",
+        "lat": 40.7,
+        "lng": -74.0,
+        "instrument_id": 1
+      }
+    ]
+  }
+}

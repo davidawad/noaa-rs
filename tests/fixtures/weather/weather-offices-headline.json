@@ -1,0 +1,18 @@
+{
+  "endpoint_id": "weather.offices.headline",
+  "service": "api.weather.gov",
+  "request_path": "/offices/{office}/headlines/{headline_id}",
+  "output_shape": "Headline",
+  "sample": {
+    "@context": [
+      "https://geojson.org/geojson-ld/geojson-context.jsonld"
+    ],
+    "id": "https://api.weather.gov/example/synthetic",
+    "type": "Feature",
+    "geometry": null,
+    "properties": {
+      "id": "synthetic-1",
+      "name": "Synthetic NOAA/NWS observation"
+    }
+  }
+}

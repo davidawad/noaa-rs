@@ -1,0 +1,16 @@
+{
+  "endpoint_id": "nwps-flood.gauge",
+  "sample": {
+    "lid": "PHBP1",
+    "flood": {
+      "categories": {
+        "minor": {
+          "stage": 7.0
+        },
+        "moderate": {
+          "stage": 9.0
+        }
+      }
+    }
+  }
+}

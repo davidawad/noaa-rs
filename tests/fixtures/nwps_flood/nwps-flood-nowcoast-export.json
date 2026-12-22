@@ -1,0 +1,9 @@
+{
+  "endpoint_id": "nwps-flood.nowcoast-export",
+  "sample": {
+    "content_type": "image/png",
+    "width": 256,
+    "height": 256
+  },
+  "service": "nowCOAST GeoServer OGC"
+}

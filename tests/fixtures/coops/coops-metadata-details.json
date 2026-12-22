@@ -1,0 +1,9 @@
+{
+  "endpoint_id": "coops.metadata.details",
+  "service": "CO-OPS Metadata API",
+  "sample": {
+    "id": "8518750",
+    "established": "2020-01-01 00:00:00.0",
+    "noaachart": "12345"
+  }
+}

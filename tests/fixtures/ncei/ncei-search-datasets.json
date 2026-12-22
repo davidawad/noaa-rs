@@ -1,0 +1,7 @@
+{
+  "endpoint_id": "ncei.search.datasets",
+  "service": "NCEI Access Data Service Search",
+  "sample": {
+    "results": []
+  }
+}

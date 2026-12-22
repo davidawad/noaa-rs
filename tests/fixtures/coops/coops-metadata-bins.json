@@ -1,0 +1,15 @@
+{
+  "endpoint_id": "coops.metadata.bins",
+  "service": "CO-OPS Metadata API",
+  "sample": {
+    "units": "meters",
+    "nbr_of_bins": 1,
+    "binList": [
+      {
+        "bin": 1,
+        "depth": 2.0,
+        "qc_flag": 1
+      }
+    ]
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "endpoint_id": "weather.aviation.sigmets.atsu.date",
+  "service": "api.weather.gov",
+  "request_path": "/aviation/sigmets/{atsu}/{date}",
+  "output_shape": "FeatureCollection<SIGMET>",
+  "sample": {
+    "@context": [
+      "https://geojson.org/geojson-ld/geojson-context.jsonld"
+    ],
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "id": "synthetic-1",
+        "type": "Feature",
+        "geometry": null,
+        "properties": {
+          "id": "synthetic-1",
+          "name": "Synthetic NOAA/NWS observation"
+        }
+      }
+    ]
+  }
+}

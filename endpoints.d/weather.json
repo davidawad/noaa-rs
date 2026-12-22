@@ -1,0 +1,1762 @@
+[
+  {
+    "id": "weather.alerts.search",
+    "service": "api.weather.gov",
+    "method": "GET",
+    "path": "/alerts",
+    "params": [
+      "area",
+      "certainty",
+      "code",
+      "event",
+      "message_type",
+      "point",
+      "severity",
+      "status",
+      "urgency",
+      "start",
+      "end",
+      "region",
+      "region_type",
+      "zone"
+    ],
+    "param_types": {
+      "area": "string",
+      "certainty": "string",
+      "code": "string",
+      "event": "string",
+      "message_type": "string",
+      "point": "Coordinates",
+      "severity": "string",
+      "status": "string",
+      "urgency": "string",
+      "start": "string",
+      "end": "string",
+      "region": "string",
+      "region_type": "string",
+      "zone": "ZoneId"
+    },
+    "required_params": [],
+    "defaults": {},
+    "auth": "none",
+    "cadence": "live; NOAA/NWS operational feed",
+    "output_shape": "FeatureCollection<Alert>",
+    "typed_method": "Client::alerts().search",
+    "terms": "US public domain; credit NOAA/NWS",
+    "example_params": {
+      "point": "40.0,-75.0"
+    }
+  },
+  {
+    "id": "weather.alerts.active",
+    "service": "api.weather.gov",
+    "method": "GET",
+    "path": "/alerts/active",
+    "params": [
+      "area",
+      "event",
+      "message_type",
+      "point",
+      "severity",
+      "status",
+      "urgency",
+      "code",
+      "region",
+      "region_type",
+      "zone",
+      "certainty"
+    ],
+    "param_types": {
+      "area": "string",
+      "event": "string",
+      "message_type": "string",
+      "point": "Coordinates",
+      "severity": "string",
+      "status": "string",
+      "urgency": "string",
+      "code": "string",
+      "region": "string",
+      "region_type": "string",
+      "zone": "ZoneId",
+      "certainty": "string"
+    },
+    "required_params": [],
+    "defaults": {},
+    "auth": "none",
+    "cadence": "live; NOAA/NWS operational feed",
+    "output_shape": "FeatureCollection<Alert>",
+    "typed_method": "Client::alerts().active",
+    "terms": "US public domain; credit NOAA/NWS",
+    "example_params": {
+      "point": "40.0,-75.0"
+    }
+  },
+  {
+    "id": "weather.alerts.active.count",
+    "service": "api.weather.gov",
+    "method": "GET",
+    "path": "/alerts/active/count",
+    "params": [],
+    "param_types": {},
+    "required_params": [],
+    "defaults": {},
+    "auth": "none",
+    "cadence": "live; NOAA/NWS operational feed",
+    "output_shape": "ActiveAlertCounts",
+    "typed_method": "Client::alerts().active_count",
+    "terms": "US public domain; credit NOAA/NWS",
+    "example_params": {}
+  },
+  {
+    "id": "weather.alerts.active.zone",
+    "service": "api.weather.gov",
+    "method": "GET",
+    "path": "/alerts/active/zone/{zone_id}",
+    "params": [
+      "zone_id"
+    ],
+    "param_types": {
+      "zone_id": "ZoneId"
+    },
+    "required_params": [
+      "zone_id"
+    ],
+    "defaults": {},
+    "auth": "none",
+    "cadence": "live; NOAA/NWS operational feed",
+    "output_shape": "FeatureCollection<Alert>",
+    "typed_method": "Client::alerts().active_for_zone",
+    "terms": "US public domain; credit NOAA/NWS",
+    "example_params": {
+      "zone_id": "PAZ001"
+    }
+  },
+  {
+    "id": "weather.alerts.active.area",
+    "service": "api.weather.gov",
+    "method": "GET",
+    "path": "/alerts/active/area/{area}",
+    "params": [
+      "area"
+    ],
+    "param_types": {
+      "area": "string"
+    },
+    "required_params": [
+      "area"
+    ],
+    "defaults": {},
+    "auth": "none",
+    "cadence": "live; NOAA/NWS operational feed",
+    "output_shape": "FeatureCollection<Alert>",
+    "typed_method": "Client::alerts().active_for_area",
+    "terms": "US public domain; credit NOAA/NWS",
+    "example_params": {
+      "area": "PA"
+    }
+  },
+  {
+    "id": "weather.alerts.active.region",
+    "service": "api.weather.gov",
+    "method": "GET",
+    "path": "/alerts/active/region/{region}",
+    "params": [
+      "region"
+    ],
+    "param_types": {
+      "region": "string"
+    },
+    "required_params": [
+      "region"
+    ],
+    "defaults": {},
+    "auth": "none",
+    "cadence": "live; NOAA/NWS operational feed",
+    "output_shape": "FeatureCollection<Alert>",
+    "typed_method": "Client::alerts().active_for_marine_region",
+    "terms": "US public domain; credit NOAA/NWS",
+    "example_params": {
+      "region": "AL"
+    }
+  },
+  {
+    "id": "weather.alerts.types",
+    "service": "api.weather.gov",
+    "method": "GET",
+    "path": "/alerts/types",
+    "params": [],
+    "param_types": {},
+    "required_params": [],
+    "defaults": {},
+    "auth": "none",
+    "cadence": "live; NOAA/NWS operational feed",
+    "output_shape": "AlertEventTypes",
+    "typed_method": "Client::alerts().types",
+    "terms": "US public domain; credit NOAA/NWS",
+    "example_params": {}
+  },
+  {
+    "id": "weather.alerts.get",
+    "service": "api.weather.gov",
+    "method": "GET",
+    "path": "/alerts/{alert_id}",
+    "params": [
+      "alert_id"
+    ],
+    "param_types": {
+      "alert_id": "AlertId"
+    },
+    "required_params": [
+      "alert_id"
+    ],
+    "defaults": {},
+    "auth": "none",
+    "cadence": "live; NOAA/NWS operational feed",
+    "output_shape": "Feature<Alert>",
+    "typed_method": "Client::alerts().get",
+    "terms": "US public domain; credit NOAA/NWS",
+    "example_params": {
+      "alert_id": "urn:oid:2.49.0.1.840.0.abc"
+    }
+  },
+  {
+    "id": "weather.aviation.cwsu",
+    "service": "api.weather.gov",
+    "method": "GET",
+    "path": "/aviation/cwsus/{cwsu_id}",
+    "params": [
+      "cwsu_id"
+    ],
+    "param_types": {
+      "cwsu_id": "CwsuId"
+    },
+    "required_params": [
+      "cwsu_id"
+    ],
+    "defaults": {},
+    "auth": "none",
+    "cadence": "live; NOAA/NWS operational feed",
+    "output_shape": "CWSU",
+    "typed_method": "Client::aviation().cwsu",
+    "terms": "US public domain; credit NOAA/NWS",
+    "example_params": {
+      "cwsu_id": "ZNY"
+    }
+  },
+  {
+    "id": "weather.aviation.cwas",
+    "service": "api.weather.gov",
+    "method": "GET",
+    "path": "/aviation/cwsus/{cwsu_id}/cwas",
+    "params": [
+      "cwsu_id"
+    ],
+    "param_types": {
+      "cwsu_id": "CwsuId"
+    },
+    "required_params": [
+      "cwsu_id"
+    ],
+    "defaults": {},
+    "auth": "none",
+    "cadence": "live; NOAA/NWS operational feed",
+    "output_shape": "FeatureCollection<CWA>",
+    "typed_method": "Client::aviation().cwas",
+    "terms": "US public domain; credit NOAA/NWS",
+    "example_params": {
+      "cwsu_id": "ZNY"
+    }
+  },
+  {
+    "id": "weather.aviation.cwa",
+    "service": "api.weather.gov",
+    "method": "GET",
+    "path": "/aviation/cwsus/{cwsu_id}/cwas/{date}/{sequence}",
+    "params": [
+      "cwsu_id",
+      "date",
+      "sequence"
+    ],
+    "param_types": {
+      "cwsu_id": "CwsuId",
+      "date": "date",
+      "sequence": "integer"
+    },
+    "required_params": [
+      "cwsu_id",
+      "date",
+      "sequence"
+    ],
+    "defaults": {},
+    "auth": "none",
+    "cadence": "live; NOAA/NWS operational feed",
+    "output_shape": "CWA",
+    "typed_method": "Client::aviation().cwa",
+    "terms": "US public domain; credit NOAA/NWS",
+    "example_params": {
+      "cwsu_id": "ZNY",
+      "date": "2024-01-01",
+      "sequence": 1
+    },
+    "known_upstream": "2026-12-09: the live CWSU CWA list for ZNY contained no current CWA item, so there is no valid current date/sequence to call."
+  },
+  {
+    "id": "weather.aviation.sigmets",
+    "service": "api.weather.gov",
+    "method": "GET",
+    "path": "/aviation/sigmets",
+    "params": [
+      "atsu",
+      "date",
+      "start",
+      "end"
+    ],
+    "param_types": {
+      "atsu": "string",
+      "date": "string",
+      "start": "string",
+      "end": "string"
+    },
+    "required_params": [],
+    "defaults": {},
+    "auth": "none",
+    "cadence": "live; NOAA/NWS operational feed",
+    "output_shape": "FeatureCollection<SIGMET>",
+    "typed_method": "Client::aviation().sigmets",
+    "terms": "US public domain; credit NOAA/NWS",
+    "example_params": {}
+  },
+  {
+    "id": "weather.aviation.sigmets.atsu",
+    "service": "api.weather.gov",
+    "method": "GET",
+    "path": "/aviation/sigmets/{atsu}",
+    "params": [
+      "atsu"
+    ],
+    "param_types": {
+      "atsu": "AtsuId"
+    },
+    "required_params": [
+      "atsu"
+    ],
+    "defaults": {},
+    "auth": "none",
+    "cadence": "live; NOAA/NWS operational feed",
+    "output_shape": "FeatureCollection<SIGMET>",
+    "typed_method": "Client::aviation().sigmets_for_atsu",
+    "terms": "US public domain; credit NOAA/NWS",
+    "example_params": {
+      "atsu": "KKCI"
+    }
+  },
+  {
+    "id": "weather.aviation.sigmets.atsu.date",
+    "service": "api.weather.gov",
+    "method": "GET",
+    "path": "/aviation/sigmets/{atsu}/{date}",
+    "params": [
+      "atsu",
+      "date"
+    ],
+    "param_types": {
+      "atsu": "AtsuId",
+      "date": "date"
+    },
+    "required_params": [
+      "atsu",
+      "date"
+    ],
+    "defaults": {},
+    "auth": "none",
+    "cadence": "live; NOAA/NWS operational feed",
+    "output_shape": "FeatureCollection<SIGMET>",
+    "typed_method": "Client::aviation().sigmets_for_atsu_on",
+    "terms": "US public domain; credit NOAA/NWS",
+    "example_params": {
+      "atsu": "KKCI",
+      "date": "2024-01-01"
+    }
+  },
+  {
+    "id": "weather.aviation.sigmet",
+    "service": "api.weather.gov",
+    "method": "GET",
+    "path": "/aviation/sigmets/{atsu}/{date}/{time}",
+    "params": [
+      "atsu",
+      "date",
+      "time"
+    ],
+    "param_types": {
+      "atsu": "AtsuId",
+      "date": "date",
+      "time": "timestamp"
+    },
+    "required_params": [
+      "atsu",
+      "date",
+      "time"
+    ],
+    "defaults": {},
+    "auth": "none",
+    "cadence": "live; NOAA/NWS operational feed",
+    "output_shape": "SIGMET",
+    "typed_method": "Client::aviation().sigmet",
+    "terms": "US public domain; credit NOAA/NWS",
+    "example_params": {
+      "atsu": "KKCI",
+      "date": "2024-01-01",
+      "time": "2024-01-01T12:00:00Z"
+    }
+  },
+  {
+    "id": "weather.glossary.terms",
+    "service": "api.weather.gov",
+    "method": "GET",
+    "path": "/glossary",
+    "params": [],
+    "param_types": {},
+    "required_params": [],
+    "defaults": {},
+    "auth": "none",
+    "cadence": "live; NOAA/NWS operational feed",
+    "output_shape": "Glossary",
+    "typed_method": "Client::glossary().terms",
+    "terms": "US public domain; credit NOAA/NWS",
+    "example_params": {}
+  },
+  {
+    "id": "weather.gridpoints.get",
+    "service": "api.weather.gov",
+    "method": "GET",
+    "path": "/gridpoints/{office}/{x},{y}",
+    "params": [
+      "office",
+      "x",
+      "y"
+    ],
+    "param_types": {
+      "office": "OfficeId",
+      "x": "integer",
+      "y": "integer"
+    },
+    "required_params": [
+      "office",
+      "x",
+      "y"
+    ],
+    "defaults": {},
+    "auth": "none",
+    "cadence": "live; NOAA/NWS operational feed",
+    "output_shape": "Gridpoint",
+    "typed_method": "Client::gridpoints().get",
+    "terms": "US public domain; credit NOAA/NWS",
+    "example_params": {
+      "office": "PHI",
+      "x": 75,
+      "y": 110
+    }
+  },
+  {
+    "id": "weather.gridpoints.forecast",
+    "service": "api.weather.gov",
+    "method": "GET",
+    "path": "/gridpoints/{office}/{x},{y}/forecast",
+    "params": [
+      "office",
+      "x",
+      "y",
+      "units",
+      "feature"
+    ],
+    "param_types": {
+      "office": "OfficeId",
+      "x": "integer",
+      "y": "integer",
+      "units": "ForecastUnits",
+      "feature": "string"
+    },
+    "required_params": [
+      "office",
+      "x",
+      "y"
+    ],
+    "defaults": {
+      "units": "us"
+    },
+    "auth": "none",
+    "cadence": "live; NOAA/NWS operational feed",
+    "output_shape": "Forecast",
+    "typed_method": "Client::gridpoints().forecast",
+    "terms": "US public domain; credit NOAA/NWS",
+    "example_params": {
+      "office": "PHI",
+      "x": 75,
+      "y": 110,
+      "units": "us"
+    }
+  },
+  {
+    "id": "weather.gridpoints.forecast.hourly",
+    "service": "api.weather.gov",
+    "method": "GET",
+    "path": "/gridpoints/{office}/{x},{y}/forecast/hourly",
+    "params": [
+      "office",
+      "x",
+      "y",
+      "units",
+      "feature"
+    ],
+    "param_types": {
+      "office": "OfficeId",
+      "x": "integer",
+      "y": "integer",
+      "units": "ForecastUnits",
+      "feature": "string"
+    },
+    "required_params": [
+      "office",
+      "x",
+      "y"
+    ],
+    "defaults": {
+      "units": "us"
+    },
+    "auth": "none",
+    "cadence": "live; NOAA/NWS operational feed",
+    "output_shape": "HourlyForecast",
+    "typed_method": "Client::gridpoints().forecast_hourly",
+    "terms": "US public domain; credit NOAA/NWS",
+    "example_params": {
+      "office": "PHI",
+      "x": 75,
+      "y": 110,
+      "units": "us"
+    }
+  },
+  {
+    "id": "weather.gridpoints.stations",
+    "service": "api.weather.gov",
+    "method": "GET",
+    "path": "/gridpoints/{office}/{x},{y}/stations",
+    "params": [
+      "office",
+      "x",
+      "y",
+      "limit"
+    ],
+    "param_types": {
+      "office": "OfficeId",
+      "x": "integer",
+      "y": "integer",
+      "limit": "integer"
+    },
+    "required_params": [
+      "office",
+      "x",
+      "y"
+    ],
+    "defaults": {},
+    "auth": "none",
+    "cadence": "live; NOAA/NWS operational feed",
+    "output_shape": "FeatureCollection<Station>",
+    "typed_method": "Client::gridpoints().stations",
+    "terms": "US public domain; credit NOAA/NWS",
+    "example_params": {
+      "office": "PHI",
+      "x": 75,
+      "y": 110
+    }
+  },
+  {
+    "id": "weather.offices.get",
+    "service": "api.weather.gov",
+    "method": "GET",
+    "path": "/offices/{office}",
+    "params": [
+      "office"
+    ],
+    "param_types": {
+      "office": "OfficeId"
+    },
+    "required_params": [
+      "office"
+    ],
+    "defaults": {},
+    "auth": "none",
+    "cadence": "live; NOAA/NWS operational feed",
+    "output_shape": "Office",
+    "typed_method": "Client::offices().get",
+    "terms": "US public domain; credit NOAA/NWS",
+    "example_params": {
+      "office": "PHI"
+    }
+  },
+  {
+    "id": "weather.offices.headlines",
+    "service": "api.weather.gov",
+    "method": "GET",
+    "path": "/offices/{office}/headlines",
+    "params": [
+      "office"
+    ],
+    "param_types": {
+      "office": "OfficeId"
+    },
+    "required_params": [
+      "office"
+    ],
+    "defaults": {},
+    "auth": "none",
+    "cadence": "live; NOAA/NWS operational feed",
+    "output_shape": "FeatureCollection<Headline>",
+    "typed_method": "Client::offices().headlines",
+    "terms": "US public domain; credit NOAA/NWS",
+    "example_params": {
+      "office": "PHI"
+    }
+  },
+  {
+    "id": "weather.offices.headline",
+    "service": "api.weather.gov",
+    "method": "GET",
+    "path": "/offices/{office}/headlines/{headline_id}",
+    "params": [
+      "office",
+      "headline_id"
+    ],
+    "param_types": {
+      "office": "OfficeId",
+      "headline_id": "string"
+    },
+    "required_params": [
+      "office",
+      "headline_id"
+    ],
+    "defaults": {},
+    "auth": "none",
+    "cadence": "live; NOAA/NWS operational feed",
+    "output_shape": "Headline",
+    "typed_method": "Client::offices().headline",
+    "terms": "US public domain; credit NOAA/NWS",
+    "example_params": {
+      "office": "PHI",
+      "headline_id": "test"
+    }
+  },
+  {
+    "id": "weather.offices.briefing",
+    "service": "api.weather.gov",
+    "method": "GET",
+    "path": "/offices/{office}/briefing",
+    "params": [
+      "office"
+    ],
+    "param_types": {
+      "office": "OfficeId"
+    },
+    "required_params": [
+      "office"
+    ],
+    "defaults": {},
+    "auth": "none",
+    "cadence": "live; NOAA/NWS operational feed",
+    "output_shape": "Briefing",
+    "typed_method": "Client::offices().briefing",
+    "terms": "US public domain; credit NOAA/NWS",
+    "example_params": {
+      "office": "PHI"
+    }
+  },
+  {
+    "id": "weather.offices.briefing.latest",
+    "service": "api.weather.gov",
+    "method": "GET",
+    "path": "/offices/{office}/briefing/download/latest",
+    "params": [
+      "office"
+    ],
+    "param_types": {
+      "office": "OfficeId"
+    },
+    "required_params": [
+      "office"
+    ],
+    "defaults": {},
+    "auth": "none",
+    "cadence": "live; NOAA/NWS operational feed",
+    "output_shape": "PDF",
+    "typed_method": "Client::offices().latest_briefing_document",
+    "terms": "US public domain; credit NOAA/NWS",
+    "example_params": {
+      "office": "PHI"
+    },
+    "known_upstream": "2026-12-09: the PHI briefing list returned briefing=null and its documented latest download route returned HTTP 404; no current briefing is published for this office."
+  },
+  {
+    "id": "weather.offices.briefing.download",
+    "service": "api.weather.gov",
+    "method": "GET",
+    "path": "/offices/{office}/briefing/download/{briefing_id}",
+    "params": [
+      "office",
+      "briefing_id"
+    ],
+    "param_types": {
+      "office": "OfficeId",
+      "briefing_id": "string"
+    },
+    "required_params": [
+      "office",
+      "briefing_id"
+    ],
+    "defaults": {},
+    "auth": "none",
+    "cadence": "live; NOAA/NWS operational feed",
+    "output_shape": "PDF",
+    "typed_method": "Client::offices().briefing_document",
+    "terms": "US public domain; credit NOAA/NWS",
+    "example_params": {
+      "office": "PHI",
+      "briefing_id": "latest"
+    },
+    "known_upstream": "2026-12-09: the PHI briefing list returned briefing=null and its documented latest download route returned HTTP 404; no current briefing is published for this office."
+  },
+  {
+    "id": "weather.offices.weatherstories",
+    "service": "api.weather.gov",
+    "method": "GET",
+    "path": "/offices/{office}/weatherstories",
+    "params": [
+      "office"
+    ],
+    "param_types": {
+      "office": "OfficeId"
+    },
+    "required_params": [
+      "office"
+    ],
+    "defaults": {},
+    "auth": "none",
+    "cadence": "live; NOAA/NWS operational feed",
+    "output_shape": "WeatherStories",
+    "typed_method": "Client::offices().weather_stories",
+    "terms": "US public domain; credit NOAA/NWS",
+    "example_params": {
+      "office": "PHI"
+    }
+  },
+  {
+    "id": "weather.offices.weatherstories.image",
+    "service": "api.weather.gov",
+    "method": "GET",
+    "path": "/offices/{office}/weatherstories/download/{image_id}",
+    "params": [
+      "office",
+      "image_id"
+    ],
+    "param_types": {
+      "office": "OfficeId",
+      "image_id": "string"
+    },
+    "required_params": [
+      "office",
+      "image_id"
+    ],
+    "defaults": {},
+    "auth": "none",
+    "cadence": "live; NOAA/NWS operational feed",
+    "output_shape": "Image",
+    "typed_method": "Client::offices().weather_story_image",
+    "terms": "US public domain; credit NOAA/NWS",
+    "example_params": {
+      "office": "PHI",
+      "image_id": "test"
+    }
+  },
+  {
+    "id": "weather.points.get",
+    "service": "api.weather.gov",
+    "method": "GET",
+    "path": "/points/{point}",
+    "params": [
+      "point"
+    ],
+    "param_types": {
+      "point": "Coordinates"
+    },
+    "required_params": [
+      "point"
+    ],
+    "defaults": {},
+    "auth": "none",
+    "cadence": "live; NOAA/NWS operational feed",
+    "output_shape": "Feature<Point>",
+    "typed_method": "Client::points().get",
+    "terms": "US public domain; credit NOAA/NWS",
+    "example_params": {
+      "point": "40.0,-75.0"
+    }
+  },
+  {
+    "id": "weather.points.radio",
+    "service": "api.weather.gov",
+    "method": "GET",
+    "path": "/points/{point}/radio",
+    "params": [
+      "point"
+    ],
+    "param_types": {
+      "point": "Coordinates"
+    },
+    "required_params": [
+      "point"
+    ],
+    "defaults": {},
+    "auth": "none",
+    "cadence": "live; NOAA/NWS operational feed",
+    "output_shape": "RadioTransmitters",
+    "typed_method": "Client::radio().for_point",
+    "terms": "US public domain; credit NOAA/NWS",
+    "example_params": {
+      "point": "40.0,-75.0"
+    }
+  },
+  {
+    "id": "weather.products.search",
+    "service": "api.weather.gov",
+    "method": "GET",
+    "path": "/products",
+    "params": [
+      "location",
+      "start",
+      "end",
+      "limit",
+      "office",
+      "product_type",
+      "wmoid",
+      "type"
+    ],
+    "param_types": {
+      "location": "OfficeId (comma-separated string)",
+      "start": "timestamp",
+      "end": "timestamp",
+      "limit": "integer",
+      "office": "OfficeId (comma-separated string)",
+      "product_type": "string",
+      "wmoid": "string (comma-separated string)",
+      "type": "ProductTypeCode (comma-separated string)"
+    },
+    "required_params": [],
+    "defaults": {},
+    "auth": "none",
+    "cadence": "live; NOAA/NWS operational feed",
+    "output_shape": "TextProductCollection",
+    "typed_method": "Client::products().search",
+    "terms": "US public domain; credit NOAA/NWS",
+    "example_params": {
+      "limit": 1
+    }
+  },
+  {
+    "id": "weather.products.locations",
+    "service": "api.weather.gov",
+    "method": "GET",
+    "path": "/products/locations",
+    "params": [],
+    "param_types": {},
+    "required_params": [],
+    "defaults": {},
+    "auth": "none",
+    "cadence": "live; NOAA/NWS operational feed",
+    "output_shape": "TextProductLocationCollection",
+    "typed_method": "Client::products().locations",
+    "terms": "US public domain; credit NOAA/NWS",
+    "example_params": {}
+  },
+  {
+    "id": "weather.products.types",
+    "service": "api.weather.gov",
+    "method": "GET",
+    "path": "/products/types",
+    "params": [],
+    "param_types": {},
+    "required_params": [],
+    "defaults": {},
+    "auth": "none",
+    "cadence": "live; NOAA/NWS operational feed",
+    "output_shape": "TextProductTypeCollection",
+    "typed_method": "Client::products().types",
+    "terms": "US public domain; credit NOAA/NWS",
+    "example_params": {}
+  },
+  {
+    "id": "weather.products.get",
+    "service": "api.weather.gov",
+    "method": "GET",
+    "path": "/products/{product_id}",
+    "params": [
+      "product_id"
+    ],
+    "param_types": {
+      "product_id": "ProductId"
+    },
+    "required_params": [
+      "product_id"
+    ],
+    "defaults": {},
+    "auth": "none",
+    "cadence": "live; NOAA/NWS operational feed",
+    "output_shape": "TextProduct",
+    "typed_method": "Client::products().get",
+    "terms": "US public domain; credit NOAA/NWS",
+    "example_params": {
+      "product_id": "8ee8398a-31ca-485f-bd53-56e9e25b98b6"
+    }
+  },
+  {
+    "id": "weather.products.by_type",
+    "service": "api.weather.gov",
+    "method": "GET",
+    "path": "/products/types/{type_id}",
+    "params": [
+      "type_id"
+    ],
+    "param_types": {
+      "type_id": "ProductTypeCode"
+    },
+    "required_params": [
+      "type_id"
+    ],
+    "defaults": {},
+    "auth": "none",
+    "cadence": "live; NOAA/NWS operational feed",
+    "output_shape": "TextProductCollection",
+    "typed_method": "Client::products().by_type",
+    "terms": "US public domain; credit NOAA/NWS",
+    "example_params": {
+      "type_id": "AFD"
+    }
+  },
+  {
+    "id": "weather.products.locations_for_type",
+    "service": "api.weather.gov",
+    "method": "GET",
+    "path": "/products/types/{type_id}/locations",
+    "params": [
+      "type_id"
+    ],
+    "param_types": {
+      "type_id": "ProductTypeCode"
+    },
+    "required_params": [
+      "type_id"
+    ],
+    "defaults": {},
+    "auth": "none",
+    "cadence": "live; NOAA/NWS operational feed",
+    "output_shape": "TextProductLocationCollection",
+    "typed_method": "Client::products().locations_for_type",
+    "terms": "US public domain; credit NOAA/NWS",
+    "example_params": {
+      "type_id": "AFD"
+    }
+  },
+  {
+    "id": "weather.products.types_for_location",
+    "service": "api.weather.gov",
+    "method": "GET",
+    "path": "/products/locations/{location_id}/types",
+    "params": [
+      "location_id"
+    ],
+    "param_types": {
+      "location_id": "OfficeId"
+    },
+    "required_params": [
+      "location_id"
+    ],
+    "defaults": {},
+    "auth": "none",
+    "cadence": "live; NOAA/NWS operational feed",
+    "output_shape": "TextProductTypeCollection",
+    "typed_method": "Client::products().types_for_location",
+    "terms": "US public domain; credit NOAA/NWS",
+    "example_params": {
+      "location_id": "PHI"
+    }
+  },
+  {
+    "id": "weather.products.by_type_and_location",
+    "service": "api.weather.gov",
+    "method": "GET",
+    "path": "/products/types/{type_id}/locations/{location_id}",
+    "params": [
+      "type_id",
+      "location_id"
+    ],
+    "param_types": {
+      "type_id": "ProductTypeCode",
+      "location_id": "OfficeId"
+    },
+    "required_params": [
+      "type_id",
+      "location_id"
+    ],
+    "defaults": {},
+    "auth": "none",
+    "cadence": "live; NOAA/NWS operational feed",
+    "output_shape": "TextProductCollection",
+    "typed_method": "Client::products().by_type_and_location",
+    "terms": "US public domain; credit NOAA/NWS",
+    "example_params": {
+      "type_id": "AFD",
+      "location_id": "PHI"
+    }
+  },
+  {
+    "id": "weather.products.latest",
+    "service": "api.weather.gov",
+    "method": "GET",
+    "path": "/products/types/{type_id}/locations/{location_id}/latest",
+    "params": [
+      "type_id",
+      "location_id"
+    ],
+    "param_types": {
+      "type_id": "ProductTypeCode",
+      "location_id": "OfficeId"
+    },
+    "required_params": [
+      "type_id",
+      "location_id"
+    ],
+    "defaults": {},
+    "auth": "none",
+    "cadence": "live; NOAA/NWS operational feed",
+    "output_shape": "TextProduct",
+    "typed_method": "Client::products().latest",
+    "terms": "US public domain; credit NOAA/NWS",
+    "example_params": {
+      "type_id": "TAF",
+      "location_id": "JFK"
+    }
+  },
+  {
+    "id": "weather.radar.servers",
+    "service": "api.weather.gov",
+    "method": "GET",
+    "path": "/radar/servers",
+    "params": [
+      "reportingHost"
+    ],
+    "param_types": {
+      "reporting_host": "string",
+      "reportingHost": "string"
+    },
+    "required_params": [],
+    "defaults": {},
+    "auth": "none",
+    "cadence": "live; NOAA/NWS operational feed",
+    "output_shape": "RadarServers",
+    "typed_method": "Client::radar().servers",
+    "terms": "US public domain; credit NOAA/NWS",
+    "example_params": {}
+  },
+  {
+    "id": "weather.radar.server",
+    "service": "api.weather.gov",
+    "method": "GET",
+    "path": "/radar/servers/{id}",
+    "params": [
+      "id",
+      "reporting_host",
+      "reportingHost"
+    ],
+    "param_types": {
+      "id": "string",
+      "reporting_host": "string",
+      "reportingHost": "string"
+    },
+    "required_params": [
+      "id"
+    ],
+    "defaults": {},
+    "auth": "none",
+    "cadence": "live; NOAA/NWS operational feed",
+    "output_shape": "RadarServer",
+    "typed_method": "Client::radar().server",
+    "terms": "US public domain; credit NOAA/NWS",
+    "example_params": {
+      "id": "ldm4"
+    }
+  },
+  {
+    "id": "weather.radar.stations",
+    "service": "api.weather.gov",
+    "method": "GET",
+    "path": "/radar/stations",
+    "params": [
+      "stationType",
+      "reportingHost"
+    ],
+    "param_types": {
+      "station_type": "string",
+      "host": "RadarQueueHost",
+      "reporting_host": "string",
+      "stationType": "string (comma-separated string)",
+      "reportingHost": "string"
+    },
+    "required_params": [],
+    "defaults": {},
+    "auth": "none",
+    "cadence": "live; NOAA/NWS operational feed",
+    "output_shape": "FeatureCollection<RadarStation>",
+    "typed_method": "Client::radar().stations",
+    "terms": "US public domain; credit NOAA/NWS",
+    "example_params": {
+      "stationType": "WSR-88D"
+    }
+  },
+  {
+    "id": "weather.radar.station",
+    "service": "api.weather.gov",
+    "method": "GET",
+    "path": "/radar/stations/{station_id}",
+    "params": [
+      "station_id",
+      "reporting_host",
+      "reportingHost",
+      "host"
+    ],
+    "param_types": {
+      "station_id": "StationId",
+      "reporting_host": "string",
+      "reportingHost": "string",
+      "host": "RadarQueueHost"
+    },
+    "required_params": [
+      "station_id"
+    ],
+    "defaults": {},
+    "auth": "none",
+    "cadence": "live; NOAA/NWS operational feed",
+    "output_shape": "RadarStation",
+    "typed_method": "Client::radar().station",
+    "terms": "US public domain; credit NOAA/NWS",
+    "example_params": {
+      "station_id": "KLCH"
+    }
+  },
+  {
+    "id": "weather.radar.station.alarms",
+    "service": "api.weather.gov",
+    "method": "GET",
+    "path": "/radar/stations/{station_id}/alarms",
+    "params": [
+      "station_id"
+    ],
+    "param_types": {
+      "station_id": "StationId"
+    },
+    "required_params": [
+      "station_id"
+    ],
+    "defaults": {},
+    "auth": "none",
+    "cadence": "live; NOAA/NWS operational feed",
+    "output_shape": "RadarAlarms",
+    "typed_method": "Client::radar().station_alarms",
+    "terms": "US public domain; credit NOAA/NWS",
+    "example_params": {
+      "station_id": "KLCH"
+    }
+  },
+  {
+    "id": "weather.radar.queue",
+    "service": "api.weather.gov",
+    "method": "GET",
+    "path": "/radar/queues/{host}",
+    "params": [
+      "host",
+      "limit",
+      "arrived",
+      "created",
+      "published",
+      "station",
+      "type",
+      "feed",
+      "resolution"
+    ],
+    "param_types": {
+      "host": "RadarQueueHost",
+      "limit": "integer",
+      "arrived": "interval",
+      "created": "interval",
+      "published": "interval",
+      "station": "RadarStationId",
+      "type": "string",
+      "feed": "string",
+      "resolution": "integer"
+    },
+    "required_params": [
+      "host"
+    ],
+    "defaults": {},
+    "auth": "none",
+    "cadence": "live; NOAA/NWS operational feed",
+    "output_shape": "RadarQueue",
+    "typed_method": "Client::radar().queue",
+    "terms": "US public domain; credit NOAA/NWS",
+    "example_params": {
+      "host": "rds"
+    }
+  },
+  {
+    "id": "weather.radar.profiler",
+    "service": "api.weather.gov",
+    "method": "GET",
+    "path": "/radar/profilers/{station_id}",
+    "params": [
+      "station_id",
+      "time",
+      "interval"
+    ],
+    "param_types": {
+      "station_id": "StationId",
+      "time": "interval",
+      "interval": "interval"
+    },
+    "required_params": [
+      "station_id"
+    ],
+    "defaults": {},
+    "auth": "none",
+    "cadence": "live; NOAA/NWS operational feed",
+    "output_shape": "WindProfiler",
+    "typed_method": "Client::radar().wind_profiler",
+    "terms": "US public domain; credit NOAA/NWS",
+    "example_params": {
+      "station_id": "HWPA2"
+    },
+    "known_upstream": "2026-12-16: retired-upstream. api.weather.gov returned HTTP 404 for this profiler route; the current OpenAPI spec still documents it."
+  },
+  {
+    "id": "weather.radar.spgds",
+    "service": "api.weather.gov",
+    "method": "GET",
+    "path": "/radar/spgds",
+    "params": [
+      "published"
+    ],
+    "param_types": {
+      "published": "interval"
+    },
+    "required_params": [],
+    "defaults": {},
+    "auth": "none",
+    "cadence": "live; NOAA/NWS operational feed",
+    "output_shape": "SPGDs",
+    "typed_method": "Client::radar().spgds",
+    "terms": "US public domain; credit NOAA/NWS",
+    "example_params": {}
+  },
+  {
+    "id": "weather.radio.transmitters",
+    "service": "api.weather.gov",
+    "method": "GET",
+    "path": "/radio",
+    "params": [
+      "area",
+      "limit",
+      "cursor"
+    ],
+    "param_types": {
+      "area": "string",
+      "limit": "integer",
+      "cursor": "Cursor"
+    },
+    "required_params": [],
+    "defaults": {},
+    "auth": "none",
+    "cadence": "live; NOAA/NWS operational feed",
+    "output_shape": "FeatureCollection<Transmitter>",
+    "typed_method": "Client::radio().transmitters",
+    "terms": "US public domain; credit NOAA/NWS",
+    "example_params": {}
+  },
+  {
+    "id": "weather.radio.transmitter",
+    "service": "api.weather.gov",
+    "method": "GET",
+    "path": "/radio/{call_sign}",
+    "params": [
+      "call_sign"
+    ],
+    "param_types": {
+      "call_sign": "CallSign"
+    },
+    "required_params": [
+      "call_sign"
+    ],
+    "defaults": {},
+    "auth": "none",
+    "cadence": "live; NOAA/NWS operational feed",
+    "output_shape": "Transmitter",
+    "typed_method": "Client::radio().transmitter",
+    "terms": "US public domain; credit NOAA/NWS",
+    "example_params": {
+      "call_sign": "WNG647"
+    }
+  },
+  {
+    "id": "weather.radio.broadcast",
+    "service": "api.weather.gov",
+    "method": "GET",
+    "path": "/radio/{call_sign}/broadcast",
+    "params": [
+      "call_sign"
+    ],
+    "param_types": {
+      "call_sign": "CallSign"
+    },
+    "required_params": [
+      "call_sign"
+    ],
+    "defaults": {},
+    "auth": "none",
+    "cadence": "live; NOAA/NWS operational feed",
+    "output_shape": "Broadcast",
+    "typed_method": "Client::radio().broadcast",
+    "terms": "US public domain; credit NOAA/NWS",
+    "example_params": {
+      "call_sign": "WNG647"
+    }
+  },
+  {
+    "id": "weather.radio.county",
+    "service": "api.weather.gov",
+    "method": "GET",
+    "path": "/zones/county/{zone_id}/radio",
+    "params": [
+      "zone_id"
+    ],
+    "param_types": {
+      "zone_id": "ZoneId"
+    },
+    "required_params": [
+      "zone_id"
+    ],
+    "defaults": {},
+    "auth": "none",
+    "cadence": "live; NOAA/NWS operational feed",
+    "output_shape": "FeatureCollection<Transmitter>",
+    "typed_method": "Client::radio().transmitters_for_county",
+    "terms": "US public domain; credit NOAA/NWS",
+    "example_params": {
+      "zone_id": "PAZ001"
+    }
+  },
+  {
+    "id": "weather.stations.list",
+    "service": "api.weather.gov",
+    "method": "GET",
+    "path": "/stations",
+    "params": [
+      "id",
+      "state",
+      "limit",
+      "cursor"
+    ],
+    "param_types": {
+      "id": "StationId (comma-separated string)",
+      "state": "AreaCode (comma-separated string)",
+      "limit": "integer",
+      "cursor": "Cursor"
+    },
+    "required_params": [],
+    "defaults": {},
+    "auth": "none",
+    "cadence": "live; NOAA/NWS operational feed",
+    "output_shape": "FeatureCollection<Station>",
+    "typed_method": "Client::stations().list",
+    "terms": "US public domain; credit NOAA/NWS",
+    "example_params": {
+      "state": "PA",
+      "limit": 1
+    }
+  },
+  {
+    "id": "weather.stations.get",
+    "service": "api.weather.gov",
+    "method": "GET",
+    "path": "/stations/{station_id}",
+    "params": [
+      "station_id"
+    ],
+    "param_types": {
+      "station_id": "StationId"
+    },
+    "required_params": [
+      "station_id"
+    ],
+    "defaults": {},
+    "auth": "none",
+    "cadence": "live; NOAA/NWS operational feed",
+    "output_shape": "Feature<Station>",
+    "typed_method": "Client::stations().get",
+    "terms": "US public domain; credit NOAA/NWS",
+    "example_params": {
+      "station_id": "KLCH"
+    }
+  },
+  {
+    "id": "weather.stations.observations",
+    "service": "api.weather.gov",
+    "method": "GET",
+    "path": "/stations/{station_id}/observations",
+    "params": [
+      "station_id",
+      "start",
+      "end",
+      "limit",
+      "cursor"
+    ],
+    "param_types": {
+      "station_id": "StationId",
+      "start": "timestamp",
+      "end": "timestamp",
+      "limit": "integer",
+      "cursor": "Cursor"
+    },
+    "required_params": [
+      "station_id"
+    ],
+    "defaults": {},
+    "auth": "none",
+    "cadence": "live; NOAA/NWS operational feed",
+    "output_shape": "FeatureCollection<Observation>",
+    "typed_method": "Client::stations().observations",
+    "terms": "US public domain; credit NOAA/NWS",
+    "example_params": {
+      "station_id": "KLCH"
+    }
+  },
+  {
+    "id": "weather.stations.observations.latest",
+    "service": "api.weather.gov",
+    "method": "GET",
+    "path": "/stations/{station_id}/observations/latest",
+    "params": [
+      "station_id",
+      "require_qc"
+    ],
+    "param_types": {
+      "station_id": "StationId",
+      "require_qc": "boolean"
+    },
+    "required_params": [
+      "station_id"
+    ],
+    "defaults": {
+      "require_qc": false
+    },
+    "auth": "none",
+    "cadence": "live; NOAA/NWS operational feed",
+    "output_shape": "Feature<Observation>",
+    "typed_method": "Client::stations().latest_observation",
+    "terms": "US public domain; credit NOAA/NWS",
+    "example_params": {
+      "station_id": "KLCH",
+      "require_qc": false
+    }
+  },
+  {
+    "id": "weather.stations.observations.at",
+    "service": "api.weather.gov",
+    "method": "GET",
+    "path": "/stations/{station_id}/observations/{time}",
+    "params": [
+      "station_id",
+      "time"
+    ],
+    "param_types": {
+      "station_id": "StationId",
+      "time": "timestamp"
+    },
+    "required_params": [
+      "station_id",
+      "time"
+    ],
+    "defaults": {},
+    "auth": "none",
+    "cadence": "live; NOAA/NWS operational feed",
+    "output_shape": "Feature<Observation>",
+    "typed_method": "Client::stations().observation_at",
+    "terms": "US public domain; credit NOAA/NWS",
+    "example_params": {
+      "station_id": "KLCH",
+      "time": "2024-01-01T12:00:00Z"
+    }
+  },
+  {
+    "id": "weather.stations.tafs",
+    "service": "api.weather.gov",
+    "method": "GET",
+    "path": "/stations/{station_id}/tafs",
+    "params": [
+      "station_id"
+    ],
+    "param_types": {
+      "station_id": "StationId"
+    },
+    "required_params": [
+      "station_id"
+    ],
+    "defaults": {},
+    "auth": "none",
+    "cadence": "live; NOAA/NWS operational feed",
+    "output_shape": "TAFs",
+    "typed_method": "Client::stations().tafs",
+    "terms": "US public domain; credit NOAA/NWS",
+    "example_params": {
+      "station_id": "KLCH"
+    }
+  },
+  {
+    "id": "weather.stations.taf",
+    "service": "api.weather.gov",
+    "method": "GET",
+    "path": "/stations/{station_id}/tafs/{date}/{time}",
+    "params": [
+      "station_id",
+      "date",
+      "time"
+    ],
+    "param_types": {
+      "station_id": "StationId",
+      "date": "date",
+      "time": "timestamp"
+    },
+    "required_params": [
+      "station_id",
+      "date",
+      "time"
+    ],
+    "defaults": {},
+    "auth": "none",
+    "cadence": "live; NOAA/NWS operational feed",
+    "output_shape": "TAF",
+    "typed_method": "Client::stations().taf",
+    "terms": "US public domain; credit NOAA/NWS",
+    "example_params": {
+      "station_id": "KLCH",
+      "date": "2024-01-01",
+      "time": "2024-01-01T12:00:00Z"
+    }
+  },
+  {
+    "id": "weather.zones.list",
+    "service": "api.weather.gov",
+    "method": "GET",
+    "path": "/zones",
+    "params": [
+      "type",
+      "area",
+      "include_geometry",
+      "limit",
+      "id",
+      "region",
+      "point",
+      "effective"
+    ],
+    "param_types": {
+      "type": "ZoneType (comma-separated string)",
+      "area": "AreaCode (comma-separated string)",
+      "include_geometry": "boolean",
+      "limit": "integer",
+      "id": "ZoneId (comma-separated string)",
+      "region": "RegionCode (comma-separated string)",
+      "point": "Coordinates",
+      "effective": "timestamp"
+    },
+    "required_params": [],
+    "defaults": {
+      "include_geometry": false
+    },
+    "auth": "none",
+    "cadence": "live; NOAA/NWS operational feed",
+    "output_shape": "FeatureCollection<Zone>",
+    "typed_method": "Client::zones().list",
+    "terms": "US public domain; credit NOAA/NWS",
+    "example_params": {
+      "area": "PA",
+      "type": "forecast",
+      "limit": 1,
+      "include_geometry": false
+    }
+  },
+  {
+    "id": "weather.zones.list_of_type",
+    "service": "api.weather.gov",
+    "method": "GET",
+    "path": "/zones/{type}",
+    "params": [
+      "type",
+      "area",
+      "include_geometry",
+      "limit",
+      "id",
+      "region",
+      "point",
+      "effective"
+    ],
+    "param_types": {
+      "type": "ZoneType",
+      "area": "AreaCode (comma-separated string)",
+      "include_geometry": "boolean",
+      "limit": "integer",
+      "id": "ZoneId (comma-separated string)",
+      "region": "RegionCode (comma-separated string)",
+      "point": "Coordinates",
+      "effective": "timestamp"
+    },
+    "required_params": [
+      "type"
+    ],
+    "defaults": {
+      "include_geometry": false
+    },
+    "auth": "none",
+    "cadence": "live; NOAA/NWS operational feed",
+    "output_shape": "FeatureCollection<Zone>",
+    "typed_method": "Client::zones().list_of_type",
+    "terms": "US public domain; credit NOAA/NWS",
+    "example_params": {
+      "type": "forecast",
+      "area": "PA",
+      "limit": 1,
+      "include_geometry": false
+    }
+  },
+  {
+    "id": "weather.zones.forecast",
+    "service": "api.weather.gov",
+    "method": "GET",
+    "path": "/zones/{type}/{zone_id}/forecast",
+    "params": [
+      "type",
+      "zone_id"
+    ],
+    "param_types": {
+      "type": "ZoneType",
+      "zone_id": "ZoneId"
+    },
+    "required_params": [
+      "type",
+      "zone_id"
+    ],
+    "defaults": {},
+    "auth": "none",
+    "cadence": "live; NOAA/NWS operational feed",
+    "output_shape": "Feature<ZoneForecast>",
+    "typed_method": "Client::zones().forecast",
+    "terms": "US public domain; credit NOAA/NWS",
+    "example_params": {
+      "type": "forecast",
+      "zone_id": "PAZ001"
+    }
+  },
+  {
+    "id": "weather.zones.get",
+    "service": "api.weather.gov",
+    "method": "GET",
+    "path": "/zones/{type}/{zone_id}",
+    "params": [
+      "type",
+      "zone_id",
+      "include_geometry",
+      "effective"
+    ],
+    "param_types": {
+      "type": "ZoneType",
+      "zone_id": "ZoneId",
+      "include_geometry": "boolean",
+      "effective": "timestamp"
+    },
+    "required_params": [
+      "type",
+      "zone_id"
+    ],
+    "defaults": {},
+    "auth": "none",
+    "cadence": "live; NOAA/NWS operational feed",
+    "output_shape": "Feature<Zone>",
+    "typed_method": "Client::zones().get",
+    "terms": "US public domain; credit NOAA/NWS",
+    "example_params": {
+      "type": "forecast",
+      "zone_id": "PAZ001"
+    }
+  },
+  {
+    "id": "weather.zones.observations",
+    "service": "api.weather.gov",
+    "method": "GET",
+    "path": "/zones/forecast/{zone_id}/observations",
+    "params": [
+      "zone_id",
+      "start",
+      "end",
+      "limit"
+    ],
+    "param_types": {
+      "zone_id": "ZoneId",
+      "start": "timestamp",
+      "end": "timestamp",
+      "limit": "integer"
+    },
+    "required_params": [
+      "zone_id"
+    ],
+    "defaults": {},
+    "auth": "none",
+    "cadence": "live; NOAA/NWS operational feed",
+    "output_shape": "FeatureCollection<Observation>",
+    "typed_method": "Client::zones().observations",
+    "terms": "US public domain; credit NOAA/NWS",
+    "example_params": {
+      "zone_id": "PAZ001"
+    }
+  },
+  {
+    "id": "weather.zones.stations",
+    "service": "api.weather.gov",
+    "method": "GET",
+    "path": "/zones/forecast/{zone_id}/stations",
+    "params": [
+      "zone_id",
+      "limit",
+      "cursor"
+    ],
+    "param_types": {
+      "zone_id": "ZoneId",
+      "limit": "integer",
+      "cursor": "Cursor"
+    },
+    "required_params": [
+      "zone_id"
+    ],
+    "defaults": {},
+    "auth": "none",
+    "cadence": "live; NOAA/NWS operational feed",
+    "output_shape": "FeatureCollection<Station>",
+    "typed_method": "Client::zones().stations",
+    "terms": "US public domain; credit NOAA/NWS",
+    "example_params": {
+      "zone_id": "PAZ001"
+    }
+  }
+]

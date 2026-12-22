@@ -1,0 +1,11 @@
+{
+  "endpoint_id": "nwps-flood.ratings",
+  "sample": {
+    "ratings": [
+      {
+        "stage": 1.0,
+        "flow": 20.0
+      }
+    ]
+  }
+}

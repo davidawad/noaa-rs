@@ -1,0 +1,12 @@
+{
+  "endpoint_id": "nwps.reach",
+  "service": "NWPS water API",
+  "sample": {
+    "status": "ok",
+    "data": {
+      "identifier": "PHBP1",
+      "name": "Example gauge",
+      "stageflow": []
+    }
+  }
+}

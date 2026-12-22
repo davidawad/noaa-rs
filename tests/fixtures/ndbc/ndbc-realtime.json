@@ -1,0 +1,5 @@
+{
+  "endpoint_id": "ndbc.realtime",
+  "service": "NDBC buoy realtime",
+  "sample": "#YY MM DD hh mm WDIR WSPD\n26 01 01 00 00 180 5.0\n"
+}

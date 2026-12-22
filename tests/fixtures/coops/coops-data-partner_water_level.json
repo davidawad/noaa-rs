@@ -1,0 +1,13 @@
+{
+  "endpoint_id": "coops.data.partner_water_level",
+  "service": "CO-OPS Tides and Currents",
+  "sample": {
+    "data": [
+      {
+        "t": "2026-12-08 00:00",
+        "v": "1.2",
+        "f": "0,0,0,0"
+      }
+    ]
+  }
+}

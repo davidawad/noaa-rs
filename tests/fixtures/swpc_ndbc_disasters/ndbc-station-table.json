@@ -1,0 +1,4 @@
+{
+  "endpoint_id": "ndbc.station-table",
+  "sample": "# Station ID,Latitude,Longitude\n44025,40.251,-73.164\n"
+}

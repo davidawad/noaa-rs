@@ -1,0 +1,8 @@
+{
+  "endpoint_id": "coast.slr",
+  "service": "NOAA OCM sea level rise",
+  "sample": {
+    "features": [],
+    "geometryType": "esriGeometryPoint"
+  }
+}

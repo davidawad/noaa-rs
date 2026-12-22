@@ -1,0 +1,14 @@
+{
+  "endpoint_id": "coops.metadata.benchmarks",
+  "service": "CO-OPS Metadata API",
+  "sample": {
+    "benchmarkList": [
+      {
+        "designation": "TEST BM",
+        "latitude": 40.7,
+        "longitude": -74.0,
+        "published": true
+      }
+    ]
+  }
+}

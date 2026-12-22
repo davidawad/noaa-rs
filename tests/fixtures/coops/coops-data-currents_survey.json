@@ -1,0 +1,14 @@
+{
+  "endpoint_id": "coops.data.currents_survey",
+  "service": "CO-OPS Tides and Currents",
+  "sample": {
+    "data": [
+      {
+        "t": "2026-12-08 00:00",
+        "s": "0.7",
+        "d": "177",
+        "b": "1"
+      }
+    ]
+  }
+}

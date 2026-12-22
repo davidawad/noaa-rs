@@ -1,0 +1,55 @@
+[
+  {
+    "id": "swpc.3-day-forecast",
+    "service": "SWPC space weather JSON",
+    "method": "GET",
+    "path": "/json/45-day-forecast.json",
+    "params": [],
+    "auth": "none",
+    "cadence": "updated as issued",
+    "output_shape": "JSON 45-day space weather forecast (current replacement for retired 3-day route)",
+    "terms": "Public NOAA data; credit NOAA SWPC",
+    "example_params": {}
+  },
+  {
+    "id": "swpc.api",
+    "service": "SWPC space weather JSON",
+    "method": "GET",
+    "path": "/{path}",
+    "params": [
+      "path",
+      "*"
+    ],
+    "auth": "none",
+    "cadence": "live; product dependent",
+    "output_shape": "JSON or text SWPC product",
+    "terms": "Public NOAA data; credit NOAA SWPC",
+    "example_params": {
+      "path": "products/noaa-planetary-k-index.json"
+    }
+  },
+  {
+    "id": "swpc.planetary-k-index",
+    "service": "SWPC space weather JSON",
+    "method": "GET",
+    "path": "/products/noaa-planetary-k-index.json",
+    "params": [],
+    "auth": "none",
+    "cadence": "near real-time",
+    "output_shape": "JSON array of planetary K indices",
+    "terms": "Public NOAA data; credit NOAA SWPC",
+    "example_params": {}
+  },
+  {
+    "id": "swpc.xray-flux",
+    "service": "SWPC space weather JSON",
+    "method": "GET",
+    "path": "/json/goes/primary/xrays-7-day.json",
+    "params": [],
+    "auth": "none",
+    "cadence": "near real-time",
+    "output_shape": "JSON satellite flux records",
+    "terms": "Public NOAA data; credit NOAA SWPC",
+    "example_params": {}
+  }
+]

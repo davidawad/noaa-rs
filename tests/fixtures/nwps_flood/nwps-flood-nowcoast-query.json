@@ -1,0 +1,8 @@
+{
+  "endpoint_id": "nwps-flood.nowcoast-query",
+  "sample": {
+    "type": "FeatureCollection",
+    "features": []
+  },
+  "service": "nowCOAST GeoServer OGC"
+}

@@ -1,0 +1,47 @@
+[
+  {
+    "id": "ndbc.api",
+    "service": "NDBC buoy realtime",
+    "method": "GET",
+    "path": "/{path}",
+    "params": [
+      "path",
+      "*"
+    ],
+    "auth": "none",
+    "cadence": "live; product dependent",
+    "output_shape": "Text or CSV NDBC product",
+    "terms": "Public NOAA data; credit NOAA NDBC",
+    "example_params": {
+      "path": "data/realtime2/44025.txt"
+    }
+  },
+  {
+    "id": "ndbc.realtime",
+    "service": "NDBC buoy realtime",
+    "method": "GET",
+    "path": "/data/realtime2/{station}.txt",
+    "params": [
+      "station"
+    ],
+    "auth": "none",
+    "cadence": "near real-time",
+    "output_shape": "Plain text fixed-column observations",
+    "terms": "Public NOAA data; credit NDBC",
+    "example_params": {
+      "station": "44025"
+    }
+  },
+  {
+    "id": "ndbc.stations",
+    "service": "NDBC station metadata",
+    "method": "GET",
+    "path": "/data/stations/station_table.txt",
+    "params": [],
+    "auth": "none",
+    "cadence": "daily",
+    "output_shape": "Plain text station table",
+    "terms": "Public NOAA data; credit NDBC",
+    "example_params": {}
+  }
+]

@@ -1,0 +1,7 @@
+{
+  "endpoint_id": "weather.offices.briefing.download",
+  "service": "api.weather.gov",
+  "request_path": "/offices/{office}/briefing/download/{briefing_id}",
+  "output_shape": "PDF",
+  "sample": "Synthetic NOAA/NWS product body for fixture validation.\n"
+}

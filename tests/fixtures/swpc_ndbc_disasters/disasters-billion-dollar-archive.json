@@ -1,0 +1,4 @@
+{
+  "endpoint_id": "disasters.billion-dollar-archive",
+  "sample": "Weather and Climate Billion-Dollar Disasters to affect the U.S. from 1980-2024\nCost values are in millions of dollars\nName,Disaster,Begin Date,End Date,CPI-Adjusted Cost,Unadjusted Cost,Deaths\n\"Example Storm\",Flooding,20240101,20240102,1200,900,2\n"
+}

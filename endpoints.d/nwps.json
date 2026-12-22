@@ -1,0 +1,195 @@
+[
+  {
+    "id": "nwps.gauge",
+    "service": "NWPS water API",
+    "method": "GET",
+    "path": "/nwps/v1/gauges/{identifier}",
+    "params": [
+      "identifier"
+    ],
+    "auth": "none",
+    "cadence": "live",
+    "output_shape": "JSON gauge metadata and status",
+    "terms": "Public NOAA data; credit NOAA/NWS",
+    "example_params": {
+      "identifier": "PHBP1"
+    }
+  },
+  {
+    "id": "nwps.gauges",
+    "service": "NWPS water API",
+    "method": "GET",
+    "path": "/nwps/v1/gauges",
+    "params": [
+      "bbox.xmin",
+      "bbox.ymin",
+      "bbox.xmax",
+      "bbox.ymax",
+      "srid",
+      "catfim"
+    ],
+    "auth": "none",
+    "cadence": "live",
+    "output_shape": "JSON gauge collection",
+    "terms": "Public NOAA data; credit NOAA/NWS",
+    "example_params": {
+      "bbox.xmin": -75,
+      "bbox.ymin": 39,
+      "bbox.xmax": -74,
+      "bbox.ymax": 40
+    }
+  },
+  {
+    "id": "nwps.gauges-raag",
+    "service": "NWPS water API",
+    "method": "POST",
+    "path": "/nwps/v1/gauges/raag",
+    "params": [
+      "*"
+    ],
+    "auth": "none",
+    "cadence": "live",
+    "output_shape": "JSON upstream/downstream gauge results",
+    "terms": "Public NOAA data; credit NOAA/NWS",
+    "example_params": {
+      "rivers": [
+        "PHBP1"
+      ]
+    }
+  },
+  {
+    "id": "nwps.monitor",
+    "service": "NWPS water API",
+    "method": "GET",
+    "path": "/nwps/v1/monitor",
+    "params": [],
+    "auth": "none",
+    "cadence": "live",
+    "output_shape": "JSON NWPS service health and data status",
+    "terms": "Public NOAA data; credit NOAA/NWS",
+    "example_params": {}
+  },
+  {
+    "id": "nwps.product-stageflow",
+    "service": "NWPS water API",
+    "method": "GET",
+    "path": "/nwps/v1/products/stageflow/{identifier}/{pedts}",
+    "params": [
+      "identifier",
+      "pedts"
+    ],
+    "auth": "none",
+    "cadence": "live",
+    "output_shape": "JSON stage/flow product data",
+    "terms": "Public NOAA data; credit NOAA/NWS",
+    "example_params": {
+      "identifier": "PHBP1",
+      "pedts": "HGIRG"
+    }
+  },
+  {
+    "id": "nwps.ratings",
+    "service": "NWPS water API",
+    "method": "GET",
+    "path": "/nwps/v1/gauges/{identifier}/ratings",
+    "params": [
+      "identifier",
+      "limit",
+      "sort",
+      "onlyTenths"
+    ],
+    "auth": "none",
+    "cadence": "live",
+    "output_shape": "JSON gauge rating curve",
+    "terms": "Public NOAA data; credit NOAA/NWS",
+    "example_params": {
+      "identifier": "PHBP1",
+      "limit": 1
+    }
+  },
+  {
+    "id": "nwps.reach",
+    "service": "NWPS water API",
+    "method": "GET",
+    "path": "/nwps/v1/reaches/{reachId}",
+    "params": [
+      "reachId"
+    ],
+    "auth": "none",
+    "cadence": "live",
+    "output_shape": "JSON reach metadata",
+    "terms": "Public NOAA data; credit NOAA/NWS",
+    "example_params": {
+      "reachId": "01010002000001"
+    },
+    "known_upstream": "2026-12-16: NOAA NWPS returned HTTP 503 for reach metadata/streamflow; the current OpenAPI spec still documents this path and parameters."
+  },
+  {
+    "id": "nwps.reach-streamflow",
+    "service": "NWPS water API",
+    "method": "GET",
+    "path": "/nwps/v1/reaches/{reachId}/streamflow",
+    "params": [
+      "reachId",
+      "series"
+    ],
+    "auth": "none",
+    "cadence": "live",
+    "output_shape": "JSON reach streamflow forecast",
+    "terms": "Public NOAA data; credit NOAA/NWS",
+    "example_params": {
+      "reachId": "01010002000001"
+    },
+    "known_upstream": "2026-12-16: NOAA NWPS returned HTTP 503 for reach metadata/streamflow; the current OpenAPI spec still documents this path and parameters."
+  },
+  {
+    "id": "nwps.riverflow",
+    "service": "NWPS water API",
+    "method": "GET",
+    "path": "/nwps/v1/gauges/{identifier}/riverflow",
+    "params": [
+      "identifier"
+    ],
+    "auth": "none",
+    "cadence": "live",
+    "output_shape": "JSON upstream and downstream gauges",
+    "terms": "Public NOAA data; credit NOAA/NWS",
+    "example_params": {
+      "identifier": "PHBP1"
+    }
+  },
+  {
+    "id": "nwps.stageflow",
+    "service": "NWPS water API",
+    "method": "GET",
+    "path": "/nwps/v1/gauges/{identifier}/stageflow",
+    "params": [
+      "identifier"
+    ],
+    "auth": "none",
+    "cadence": "live",
+    "output_shape": "JSON stage and flow series",
+    "terms": "Public NOAA data; credit NOAA/NWS",
+    "example_params": {
+      "identifier": "PHBP1"
+    }
+  },
+  {
+    "id": "nwps.stageflow-product",
+    "service": "NWPS water API",
+    "method": "GET",
+    "path": "/nwps/v1/gauges/{identifier}/stageflow/{product}",
+    "params": [
+      "identifier",
+      "product"
+    ],
+    "auth": "none",
+    "cadence": "live",
+    "output_shape": "JSON observed or forecast stage and flow series",
+    "terms": "Public NOAA data; credit NOAA/NWS",
+    "example_params": {
+      "identifier": "PHBP1",
+      "product": "observed"
+    }
+  }
+]

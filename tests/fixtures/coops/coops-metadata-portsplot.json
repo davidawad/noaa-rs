@@ -1,0 +1,8 @@
+{
+  "endpoint_id": "coops.metadata.portsplot",
+  "service": "CO-OPS Metadata API",
+  "sample": {
+    "id": "8518750",
+    "plots": []
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "endpoint_id": "coops.metadata.supersededdatums",
+  "service": "CO-OPS Metadata API",
+  "sample": {
+    "datums": [
+      {
+        "name": "MLLW",
+        "description": "Mean lower low water",
+        "value": 0.0
+      }
+    ]
+  }
+}

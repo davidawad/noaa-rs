@@ -1,0 +1,7 @@
+{
+  "endpoint_id": "coops.metadata.tidepredoffsets",
+  "service": "CO-OPS Metadata API",
+  "sample": {
+    "notices": []
+  }
+}

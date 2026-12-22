@@ -1,0 +1,3072 @@
+[
+  {
+    "id": "coops.data.water_level",
+    "service": "CO-OPS Tides and Currents",
+    "method": "GET",
+    "path": "/api/prod/datagetter",
+    "params": [
+      "product",
+      "station",
+      "begin_date",
+      "end_date",
+      "date",
+      "range",
+      "time_zone",
+      "units",
+      "format",
+      "application",
+      "datum"
+    ],
+    "parameters": [
+      {
+        "name": "product",
+        "type": "string",
+        "default": "water_level",
+        "required": true
+      },
+      {
+        "name": "station",
+        "type": "string",
+        "required": true
+      },
+      {
+        "name": "begin_date",
+        "type": "string",
+        "required": false
+      },
+      {
+        "name": "end_date",
+        "type": "string",
+        "required": false
+      },
+      {
+        "name": "date",
+        "type": "string",
+        "required": false
+      },
+      {
+        "name": "range",
+        "type": "integer",
+        "required": false
+      },
+      {
+        "name": "time_zone",
+        "type": "string",
+        "required": false,
+        "default": "gmt"
+      },
+      {
+        "name": "units",
+        "type": "string",
+        "required": false,
+        "default": "english"
+      },
+      {
+        "name": "format",
+        "type": "string",
+        "required": false,
+        "default": "json"
+      },
+      {
+        "name": "application",
+        "type": "string",
+        "required": false
+      },
+      {
+        "name": "datum",
+        "type": "string",
+        "required": true
+      }
+    ],
+    "auth": "none",
+    "cadence": "live; product dependent",
+    "output_shape": "JSON waterLevel records",
+    "terms": "Public NOAA data; credit NOAA CO-OPS; Preliminary or verified 6-minute interval water levels",
+    "example_params": {
+      "product": "water_level",
+      "station": "8518750",
+      "date": "latest",
+      "time_zone": "gmt",
+      "units": "metric",
+      "format": "json",
+      "datum": "MLLW"
+    }
+  },
+  {
+    "id": "coops.data.hourly_height",
+    "service": "CO-OPS Tides and Currents",
+    "method": "GET",
+    "path": "/api/prod/datagetter",
+    "params": [
+      "product",
+      "station",
+      "begin_date",
+      "end_date",
+      "date",
+      "range",
+      "time_zone",
+      "units",
+      "format",
+      "application",
+      "datum"
+    ],
+    "parameters": [
+      {
+        "name": "product",
+        "type": "string",
+        "default": "hourly_height",
+        "required": true
+      },
+      {
+        "name": "station",
+        "type": "string",
+        "required": true
+      },
+      {
+        "name": "begin_date",
+        "type": "string",
+        "required": false
+      },
+      {
+        "name": "end_date",
+        "type": "string",
+        "required": false
+      },
+      {
+        "name": "date",
+        "type": "string",
+        "required": false
+      },
+      {
+        "name": "range",
+        "type": "integer",
+        "required": false
+      },
+      {
+        "name": "time_zone",
+        "type": "string",
+        "required": false,
+        "default": "gmt"
+      },
+      {
+        "name": "units",
+        "type": "string",
+        "required": false,
+        "default": "english"
+      },
+      {
+        "name": "format",
+        "type": "string",
+        "required": false,
+        "default": "json"
+      },
+      {
+        "name": "application",
+        "type": "string",
+        "required": false
+      },
+      {
+        "name": "datum",
+        "type": "string",
+        "required": true
+      }
+    ],
+    "auth": "none",
+    "cadence": "live; product dependent",
+    "output_shape": "JSON waterLevel records",
+    "terms": "Public NOAA data; credit NOAA CO-OPS; Verified hourly water level heights",
+    "example_params": {
+      "product": "hourly_height",
+      "station": "8518750",
+      "time_zone": "gmt",
+      "units": "metric",
+      "format": "json",
+      "datum": "MLLW",
+      "begin_date": "20241201",
+      "end_date": "20241202"
+    }
+  },
+  {
+    "id": "coops.data.high_low",
+    "service": "CO-OPS Tides and Currents",
+    "method": "GET",
+    "path": "/api/prod/datagetter",
+    "params": [
+      "product",
+      "station",
+      "begin_date",
+      "end_date",
+      "date",
+      "range",
+      "time_zone",
+      "units",
+      "format",
+      "application",
+      "datum"
+    ],
+    "parameters": [
+      {
+        "name": "product",
+        "type": "string",
+        "default": "high_low",
+        "required": true
+      },
+      {
+        "name": "station",
+        "type": "string",
+        "required": true
+      },
+      {
+        "name": "begin_date",
+        "type": "string",
+        "required": false
+      },
+      {
+        "name": "end_date",
+        "type": "string",
+        "required": false
+      },
+      {
+        "name": "date",
+        "type": "string",
+        "required": false
+      },
+      {
+        "name": "range",
+        "type": "integer",
+        "required": false
+      },
+      {
+        "name": "time_zone",
+        "type": "string",
+        "required": false,
+        "default": "gmt"
+      },
+      {
+        "name": "units",
+        "type": "string",
+        "required": false,
+        "default": "english"
+      },
+      {
+        "name": "format",
+        "type": "string",
+        "required": false,
+        "default": "json"
+      },
+      {
+        "name": "application",
+        "type": "string",
+        "required": false
+      },
+      {
+        "name": "datum",
+        "type": "string",
+        "required": true
+      }
+    ],
+    "auth": "none",
+    "cadence": "live; product dependent",
+    "output_shape": "JSON waterLevel records",
+    "terms": "Public NOAA data; credit NOAA CO-OPS; Verified high and low water levels",
+    "example_params": {
+      "product": "high_low",
+      "station": "8518750",
+      "time_zone": "gmt",
+      "units": "metric",
+      "format": "json",
+      "datum": "MLLW",
+      "begin_date": "20241201",
+      "end_date": "20241202"
+    }
+  },
+  {
+    "id": "coops.data.daily_max_min",
+    "service": "CO-OPS Tides and Currents",
+    "method": "GET",
+    "path": "/api/prod/datagetter",
+    "params": [
+      "product",
+      "station",
+      "begin_date",
+      "end_date",
+      "range",
+      "time_zone",
+      "units",
+      "format",
+      "application",
+      "datum",
+      "interval"
+    ],
+    "parameters": [
+      {
+        "name": "product",
+        "type": "string",
+        "default": "daily_max_min",
+        "required": true
+      },
+      {
+        "name": "station",
+        "type": "string",
+        "required": true
+      },
+      {
+        "name": "begin_date",
+        "type": "string",
+        "required": false
+      },
+      {
+        "name": "end_date",
+        "type": "string",
+        "required": false
+      },
+      {
+        "name": "range",
+        "type": "integer",
+        "required": false
+      },
+      {
+        "name": "time_zone",
+        "type": "string",
+        "required": false,
+        "default": "gmt"
+      },
+      {
+        "name": "units",
+        "type": "string",
+        "required": false,
+        "default": "english"
+      },
+      {
+        "name": "format",
+        "type": "string",
+        "required": false,
+        "default": "json"
+      },
+      {
+        "name": "application",
+        "type": "string",
+        "required": false
+      },
+      {
+        "name": "datum",
+        "type": "string",
+        "required": true
+      },
+      {
+        "name": "interval",
+        "type": "string",
+        "default": "h",
+        "required": false
+      }
+    ],
+    "auth": "none",
+    "cadence": "live; product dependent",
+    "output_shape": "JSON daily maximum/minimum water level records",
+    "terms": "Public NOAA data; credit NOAA CO-OPS; Preliminary or verified 6-minute interval water levels",
+    "example_params": {
+      "product": "daily_max_min",
+      "station": "8518750",
+      "time_zone": "gmt",
+      "units": "metric",
+      "format": "json",
+      "datum": "IGLD",
+      "begin_date": "20241201",
+      "end_date": "20241202"
+    }
+  },
+  {
+    "id": "coops.data.daily_mean",
+    "service": "CO-OPS Tides and Currents",
+    "method": "GET",
+    "path": "/api/prod/datagetter",
+    "params": [
+      "product",
+      "station",
+      "begin_date",
+      "end_date",
+      "date",
+      "range",
+      "time_zone",
+      "units",
+      "format",
+      "application",
+      "datum"
+    ],
+    "parameters": [
+      {
+        "name": "product",
+        "type": "string",
+        "default": "daily_mean",
+        "required": true
+      },
+      {
+        "name": "station",
+        "type": "string",
+        "required": true
+      },
+      {
+        "name": "begin_date",
+        "type": "string",
+        "required": false
+      },
+      {
+        "name": "end_date",
+        "type": "string",
+        "required": false
+      },
+      {
+        "name": "date",
+        "type": "string",
+        "required": false
+      },
+      {
+        "name": "range",
+        "type": "integer",
+        "required": false
+      },
+      {
+        "name": "time_zone",
+        "type": "string",
+        "required": false,
+        "default": "gmt"
+      },
+      {
+        "name": "units",
+        "type": "string",
+        "required": false,
+        "default": "english"
+      },
+      {
+        "name": "format",
+        "type": "string",
+        "required": false,
+        "default": "json"
+      },
+      {
+        "name": "application",
+        "type": "string",
+        "required": false
+      },
+      {
+        "name": "datum",
+        "type": "string",
+        "required": true
+      }
+    ],
+    "auth": "none",
+    "cadence": "live; product dependent",
+    "output_shape": "JSON daily mean water level records",
+    "terms": "Public NOAA data; credit NOAA CO-OPS; Verified daily mean water level; Great Lakes only",
+    "example_params": {
+      "product": "daily_mean",
+      "station": "8518750",
+      "time_zone": "gmt",
+      "units": "metric",
+      "format": "json",
+      "datum": "IGLD",
+      "begin_date": "20241201",
+      "end_date": "20241202"
+    }
+  },
+  {
+    "id": "coops.data.monthly_mean",
+    "service": "CO-OPS Tides and Currents",
+    "method": "GET",
+    "path": "/api/prod/datagetter",
+    "params": [
+      "product",
+      "station",
+      "begin_date",
+      "end_date",
+      "date",
+      "range",
+      "time_zone",
+      "units",
+      "format",
+      "application",
+      "datum"
+    ],
+    "parameters": [
+      {
+        "name": "product",
+        "type": "string",
+        "default": "monthly_mean",
+        "required": true
+      },
+      {
+        "name": "station",
+        "type": "string",
+        "required": true
+      },
+      {
+        "name": "begin_date",
+        "type": "string",
+        "required": false
+      },
+      {
+        "name": "end_date",
+        "type": "string",
+        "required": false
+      },
+      {
+        "name": "date",
+        "type": "string",
+        "required": false
+      },
+      {
+        "name": "range",
+        "type": "integer",
+        "required": false
+      },
+      {
+        "name": "time_zone",
+        "type": "string",
+        "required": false,
+        "default": "gmt"
+      },
+      {
+        "name": "units",
+        "type": "string",
+        "required": false,
+        "default": "english"
+      },
+      {
+        "name": "format",
+        "type": "string",
+        "required": false,
+        "default": "json"
+      },
+      {
+        "name": "application",
+        "type": "string",
+        "required": false
+      },
+      {
+        "name": "datum",
+        "type": "string",
+        "required": true
+      }
+    ],
+    "auth": "none",
+    "cadence": "live; product dependent",
+    "output_shape": "JSON waterLevel records",
+    "terms": "Public NOAA data; credit NOAA CO-OPS; Verified monthly mean water level",
+    "example_params": {
+      "product": "monthly_mean",
+      "station": "8518750",
+      "time_zone": "gmt",
+      "units": "metric",
+      "format": "json",
+      "datum": "MLLW",
+      "begin_date": "20241201",
+      "end_date": "20241202"
+    }
+  },
+  {
+    "id": "coops.data.one_minute_water_level",
+    "service": "CO-OPS Tides and Currents",
+    "method": "GET",
+    "path": "/api/prod/datagetter",
+    "params": [
+      "product",
+      "station",
+      "begin_date",
+      "end_date",
+      "date",
+      "range",
+      "time_zone",
+      "units",
+      "format",
+      "application",
+      "datum"
+    ],
+    "parameters": [
+      {
+        "name": "product",
+        "type": "string",
+        "default": "one_minute_water_level",
+        "required": true
+      },
+      {
+        "name": "station",
+        "type": "string",
+        "required": true
+      },
+      {
+        "name": "begin_date",
+        "type": "string",
+        "required": false
+      },
+      {
+        "name": "end_date",
+        "type": "string",
+        "required": false
+      },
+      {
+        "name": "date",
+        "type": "string",
+        "required": false
+      },
+      {
+        "name": "range",
+        "type": "integer",
+        "required": false
+      },
+      {
+        "name": "time_zone",
+        "type": "string",
+        "required": false,
+        "default": "gmt"
+      },
+      {
+        "name": "units",
+        "type": "string",
+        "required": false,
+        "default": "english"
+      },
+      {
+        "name": "format",
+        "type": "string",
+        "required": false,
+        "default": "json"
+      },
+      {
+        "name": "application",
+        "type": "string",
+        "required": false
+      },
+      {
+        "name": "datum",
+        "type": "string",
+        "required": true
+      }
+    ],
+    "auth": "none",
+    "cadence": "live; product dependent",
+    "output_shape": "JSON waterLevel records",
+    "terms": "Public NOAA data; credit NOAA CO-OPS; Preliminary one-minute water level",
+    "example_params": {
+      "product": "one_minute_water_level",
+      "station": "8518750",
+      "date": "latest",
+      "time_zone": "gmt",
+      "units": "metric",
+      "format": "json",
+      "datum": "MLLW"
+    }
+  },
+  {
+    "id": "coops.data.predictions",
+    "service": "CO-OPS Tides and Currents",
+    "method": "GET",
+    "path": "/api/prod/datagetter",
+    "params": [
+      "product",
+      "station",
+      "begin_date",
+      "end_date",
+      "date",
+      "range",
+      "time_zone",
+      "units",
+      "format",
+      "application",
+      "datum",
+      "interval"
+    ],
+    "parameters": [
+      {
+        "name": "product",
+        "type": "string",
+        "default": "predictions",
+        "required": true
+      },
+      {
+        "name": "station",
+        "type": "string",
+        "required": true
+      },
+      {
+        "name": "begin_date",
+        "type": "string",
+        "required": false
+      },
+      {
+        "name": "end_date",
+        "type": "string",
+        "required": false
+      },
+      {
+        "name": "date",
+        "type": "string",
+        "required": false
+      },
+      {
+        "name": "range",
+        "type": "integer",
+        "required": false
+      },
+      {
+        "name": "time_zone",
+        "type": "string",
+        "required": false,
+        "default": "gmt"
+      },
+      {
+        "name": "units",
+        "type": "string",
+        "required": false,
+        "default": "english"
+      },
+      {
+        "name": "format",
+        "type": "string",
+        "required": false,
+        "default": "json"
+      },
+      {
+        "name": "application",
+        "type": "string",
+        "required": false
+      },
+      {
+        "name": "datum",
+        "type": "string",
+        "required": true
+      },
+      {
+        "name": "interval",
+        "type": "string",
+        "required": false,
+        "default": "hilo"
+      }
+    ],
+    "auth": "none",
+    "cadence": "live; product dependent",
+    "output_shape": "JSON predictions records",
+    "terms": "Public NOAA data; credit NOAA CO-OPS; Tide predictions",
+    "example_params": {
+      "product": "predictions",
+      "station": "8518750",
+      "date": "latest",
+      "time_zone": "gmt",
+      "units": "metric",
+      "format": "json",
+      "datum": "MLLW"
+    }
+  },
+  {
+    "id": "coops.data.air_gap",
+    "service": "CO-OPS Tides and Currents",
+    "method": "GET",
+    "path": "/api/prod/datagetter",
+    "params": [
+      "product",
+      "station",
+      "begin_date",
+      "end_date",
+      "date",
+      "range",
+      "time_zone",
+      "units",
+      "format",
+      "application"
+    ],
+    "parameters": [
+      {
+        "name": "product",
+        "type": "string",
+        "default": "air_gap",
+        "required": true
+      },
+      {
+        "name": "station",
+        "type": "string",
+        "required": true
+      },
+      {
+        "name": "begin_date",
+        "type": "string",
+        "required": false
+      },
+      {
+        "name": "end_date",
+        "type": "string",
+        "required": false
+      },
+      {
+        "name": "date",
+        "type": "string",
+        "required": false
+      },
+      {
+        "name": "range",
+        "type": "integer",
+        "required": false
+      },
+      {
+        "name": "time_zone",
+        "type": "string",
+        "required": false,
+        "default": "gmt"
+      },
+      {
+        "name": "units",
+        "type": "string",
+        "required": false,
+        "default": "english"
+      },
+      {
+        "name": "format",
+        "type": "string",
+        "required": false,
+        "default": "json"
+      },
+      {
+        "name": "application",
+        "type": "string",
+        "required": false
+      }
+    ],
+    "auth": "none",
+    "cadence": "live; product dependent",
+    "output_shape": "JSON airGap records",
+    "terms": "Public NOAA data; credit NOAA CO-OPS; Air gap observations",
+    "example_params": {
+      "product": "air_gap",
+      "station": "8518750",
+      "date": "latest",
+      "time_zone": "gmt",
+      "units": "metric",
+      "format": "json"
+    },
+    "known_upstream": "2026-12-09: the live NOAA CO-OPS station inventory returned no active sensor for this data product; the representative station lists contain no station providing it."
+  },
+  {
+    "id": "coops.data.air_temperature",
+    "service": "CO-OPS Tides and Currents",
+    "method": "GET",
+    "path": "/api/prod/datagetter",
+    "params": [
+      "product",
+      "station",
+      "begin_date",
+      "end_date",
+      "date",
+      "range",
+      "time_zone",
+      "units",
+      "format",
+      "application"
+    ],
+    "parameters": [
+      {
+        "name": "product",
+        "type": "string",
+        "default": "air_temperature",
+        "required": true
+      },
+      {
+        "name": "station",
+        "type": "string",
+        "required": true
+      },
+      {
+        "name": "begin_date",
+        "type": "string",
+        "required": false
+      },
+      {
+        "name": "end_date",
+        "type": "string",
+        "required": false
+      },
+      {
+        "name": "date",
+        "type": "string",
+        "required": false
+      },
+      {
+        "name": "range",
+        "type": "integer",
+        "required": false
+      },
+      {
+        "name": "time_zone",
+        "type": "string",
+        "required": false,
+        "default": "gmt"
+      },
+      {
+        "name": "units",
+        "type": "string",
+        "required": false,
+        "default": "english"
+      },
+      {
+        "name": "format",
+        "type": "string",
+        "required": false,
+        "default": "json"
+      },
+      {
+        "name": "application",
+        "type": "string",
+        "required": false
+      }
+    ],
+    "auth": "none",
+    "cadence": "live; product dependent",
+    "output_shape": "JSON met records",
+    "terms": "Public NOAA data; credit NOAA CO-OPS; Air temperature observations",
+    "example_params": {
+      "product": "air_temperature",
+      "station": "8518750",
+      "date": "latest",
+      "time_zone": "gmt",
+      "units": "metric",
+      "format": "json"
+    }
+  },
+  {
+    "id": "coops.data.water_temperature",
+    "service": "CO-OPS Tides and Currents",
+    "method": "GET",
+    "path": "/api/prod/datagetter",
+    "params": [
+      "product",
+      "station",
+      "begin_date",
+      "end_date",
+      "date",
+      "range",
+      "time_zone",
+      "units",
+      "format",
+      "application"
+    ],
+    "parameters": [
+      {
+        "name": "product",
+        "type": "string",
+        "default": "water_temperature",
+        "required": true
+      },
+      {
+        "name": "station",
+        "type": "string",
+        "required": true
+      },
+      {
+        "name": "begin_date",
+        "type": "string",
+        "required": false
+      },
+      {
+        "name": "end_date",
+        "type": "string",
+        "required": false
+      },
+      {
+        "name": "date",
+        "type": "string",
+        "required": false
+      },
+      {
+        "name": "range",
+        "type": "integer",
+        "required": false
+      },
+      {
+        "name": "time_zone",
+        "type": "string",
+        "required": false,
+        "default": "gmt"
+      },
+      {
+        "name": "units",
+        "type": "string",
+        "required": false,
+        "default": "english"
+      },
+      {
+        "name": "format",
+        "type": "string",
+        "required": false,
+        "default": "json"
+      },
+      {
+        "name": "application",
+        "type": "string",
+        "required": false
+      }
+    ],
+    "auth": "none",
+    "cadence": "live; product dependent",
+    "output_shape": "JSON met records",
+    "terms": "Public NOAA data; credit NOAA CO-OPS; Water temperature observations",
+    "example_params": {
+      "product": "water_temperature",
+      "station": "8518750",
+      "date": "latest",
+      "time_zone": "gmt",
+      "units": "metric",
+      "format": "json"
+    }
+  },
+  {
+    "id": "coops.data.wind",
+    "service": "CO-OPS Tides and Currents",
+    "method": "GET",
+    "path": "/api/prod/datagetter",
+    "params": [
+      "product",
+      "station",
+      "begin_date",
+      "end_date",
+      "date",
+      "range",
+      "time_zone",
+      "units",
+      "format",
+      "application"
+    ],
+    "parameters": [
+      {
+        "name": "product",
+        "type": "string",
+        "default": "wind",
+        "required": true
+      },
+      {
+        "name": "station",
+        "type": "string",
+        "required": true
+      },
+      {
+        "name": "begin_date",
+        "type": "string",
+        "required": false
+      },
+      {
+        "name": "end_date",
+        "type": "string",
+        "required": false
+      },
+      {
+        "name": "date",
+        "type": "string",
+        "required": false
+      },
+      {
+        "name": "range",
+        "type": "integer",
+        "required": false
+      },
+      {
+        "name": "time_zone",
+        "type": "string",
+        "required": false,
+        "default": "gmt"
+      },
+      {
+        "name": "units",
+        "type": "string",
+        "required": false,
+        "default": "english"
+      },
+      {
+        "name": "format",
+        "type": "string",
+        "required": false,
+        "default": "json"
+      },
+      {
+        "name": "application",
+        "type": "string",
+        "required": false
+      }
+    ],
+    "auth": "none",
+    "cadence": "live; product dependent",
+    "output_shape": "JSON met records",
+    "terms": "Public NOAA data; credit NOAA CO-OPS; Wind speed, direction, and gust observations",
+    "example_params": {
+      "product": "wind",
+      "station": "8518750",
+      "date": "latest",
+      "time_zone": "gmt",
+      "units": "metric",
+      "format": "json"
+    }
+  },
+  {
+    "id": "coops.data.air_pressure",
+    "service": "CO-OPS Tides and Currents",
+    "method": "GET",
+    "path": "/api/prod/datagetter",
+    "params": [
+      "product",
+      "station",
+      "begin_date",
+      "end_date",
+      "date",
+      "range",
+      "time_zone",
+      "units",
+      "format",
+      "application"
+    ],
+    "parameters": [
+      {
+        "name": "product",
+        "type": "string",
+        "default": "air_pressure",
+        "required": true
+      },
+      {
+        "name": "station",
+        "type": "string",
+        "required": true
+      },
+      {
+        "name": "begin_date",
+        "type": "string",
+        "required": false
+      },
+      {
+        "name": "end_date",
+        "type": "string",
+        "required": false
+      },
+      {
+        "name": "date",
+        "type": "string",
+        "required": false
+      },
+      {
+        "name": "range",
+        "type": "integer",
+        "required": false
+      },
+      {
+        "name": "time_zone",
+        "type": "string",
+        "required": false,
+        "default": "gmt"
+      },
+      {
+        "name": "units",
+        "type": "string",
+        "required": false,
+        "default": "english"
+      },
+      {
+        "name": "format",
+        "type": "string",
+        "required": false,
+        "default": "json"
+      },
+      {
+        "name": "application",
+        "type": "string",
+        "required": false
+      }
+    ],
+    "auth": "none",
+    "cadence": "live; product dependent",
+    "output_shape": "JSON met records",
+    "terms": "Public NOAA data; credit NOAA CO-OPS; Barometric pressure observations",
+    "example_params": {
+      "product": "air_pressure",
+      "station": "8518750",
+      "date": "latest",
+      "time_zone": "gmt",
+      "units": "metric",
+      "format": "json"
+    }
+  },
+  {
+    "id": "coops.data.conductivity",
+    "service": "CO-OPS Tides and Currents",
+    "method": "GET",
+    "path": "/api/prod/datagetter",
+    "params": [
+      "product",
+      "station",
+      "begin_date",
+      "end_date",
+      "date",
+      "range",
+      "time_zone",
+      "units",
+      "format",
+      "application"
+    ],
+    "parameters": [
+      {
+        "name": "product",
+        "type": "string",
+        "default": "conductivity",
+        "required": true
+      },
+      {
+        "name": "station",
+        "type": "string",
+        "required": true
+      },
+      {
+        "name": "begin_date",
+        "type": "string",
+        "required": false
+      },
+      {
+        "name": "end_date",
+        "type": "string",
+        "required": false
+      },
+      {
+        "name": "date",
+        "type": "string",
+        "required": false
+      },
+      {
+        "name": "range",
+        "type": "integer",
+        "required": false
+      },
+      {
+        "name": "time_zone",
+        "type": "string",
+        "required": false,
+        "default": "gmt"
+      },
+      {
+        "name": "units",
+        "type": "string",
+        "required": false,
+        "default": "english"
+      },
+      {
+        "name": "format",
+        "type": "string",
+        "required": false,
+        "default": "json"
+      },
+      {
+        "name": "application",
+        "type": "string",
+        "required": false
+      }
+    ],
+    "auth": "none",
+    "cadence": "live; product dependent",
+    "output_shape": "JSON met records",
+    "terms": "Public NOAA data; credit NOAA CO-OPS; Conductivity observations",
+    "example_params": {
+      "product": "conductivity",
+      "station": "8518750",
+      "date": "latest",
+      "time_zone": "gmt",
+      "units": "metric",
+      "format": "json"
+    }
+  },
+  {
+    "id": "coops.data.visibility",
+    "service": "CO-OPS Tides and Currents",
+    "method": "GET",
+    "path": "/api/prod/datagetter",
+    "params": [
+      "product",
+      "station",
+      "begin_date",
+      "end_date",
+      "date",
+      "range",
+      "time_zone",
+      "units",
+      "format",
+      "application"
+    ],
+    "parameters": [
+      {
+        "name": "product",
+        "type": "string",
+        "default": "visibility",
+        "required": true
+      },
+      {
+        "name": "station",
+        "type": "string",
+        "required": true
+      },
+      {
+        "name": "begin_date",
+        "type": "string",
+        "required": false
+      },
+      {
+        "name": "end_date",
+        "type": "string",
+        "required": false
+      },
+      {
+        "name": "date",
+        "type": "string",
+        "required": false
+      },
+      {
+        "name": "range",
+        "type": "integer",
+        "required": false
+      },
+      {
+        "name": "time_zone",
+        "type": "string",
+        "required": false,
+        "default": "gmt"
+      },
+      {
+        "name": "units",
+        "type": "string",
+        "required": false,
+        "default": "english"
+      },
+      {
+        "name": "format",
+        "type": "string",
+        "required": false,
+        "default": "json"
+      },
+      {
+        "name": "application",
+        "type": "string",
+        "required": false
+      }
+    ],
+    "auth": "none",
+    "cadence": "live; product dependent",
+    "output_shape": "JSON met records",
+    "terms": "Public NOAA data; credit NOAA CO-OPS; Visibility observations",
+    "example_params": {
+      "product": "visibility",
+      "station": "8518750",
+      "date": "latest",
+      "time_zone": "gmt",
+      "units": "metric",
+      "format": "json"
+    }
+  },
+  {
+    "id": "coops.data.humidity",
+    "service": "CO-OPS Tides and Currents",
+    "method": "GET",
+    "path": "/api/prod/datagetter",
+    "params": [
+      "product",
+      "station",
+      "begin_date",
+      "end_date",
+      "date",
+      "range",
+      "time_zone",
+      "units",
+      "format",
+      "application"
+    ],
+    "parameters": [
+      {
+        "name": "product",
+        "type": "string",
+        "default": "humidity",
+        "required": true
+      },
+      {
+        "name": "station",
+        "type": "string",
+        "required": true
+      },
+      {
+        "name": "begin_date",
+        "type": "string",
+        "required": false
+      },
+      {
+        "name": "end_date",
+        "type": "string",
+        "required": false
+      },
+      {
+        "name": "date",
+        "type": "string",
+        "required": false
+      },
+      {
+        "name": "range",
+        "type": "integer",
+        "required": false
+      },
+      {
+        "name": "time_zone",
+        "type": "string",
+        "required": false,
+        "default": "gmt"
+      },
+      {
+        "name": "units",
+        "type": "string",
+        "required": false,
+        "default": "english"
+      },
+      {
+        "name": "format",
+        "type": "string",
+        "required": false,
+        "default": "json"
+      },
+      {
+        "name": "application",
+        "type": "string",
+        "required": false
+      }
+    ],
+    "auth": "none",
+    "cadence": "live; product dependent",
+    "output_shape": "JSON met records",
+    "terms": "Public NOAA data; credit NOAA CO-OPS; Relative humidity observations",
+    "example_params": {
+      "product": "humidity",
+      "station": "8518750",
+      "date": "latest",
+      "time_zone": "gmt",
+      "units": "metric",
+      "format": "json"
+    }
+  },
+  {
+    "id": "coops.data.salinity",
+    "service": "CO-OPS Tides and Currents",
+    "method": "GET",
+    "path": "/api/prod/datagetter",
+    "params": [
+      "product",
+      "station",
+      "begin_date",
+      "end_date",
+      "date",
+      "range",
+      "time_zone",
+      "units",
+      "format",
+      "application"
+    ],
+    "parameters": [
+      {
+        "name": "product",
+        "type": "string",
+        "default": "salinity",
+        "required": true
+      },
+      {
+        "name": "station",
+        "type": "string",
+        "required": true
+      },
+      {
+        "name": "begin_date",
+        "type": "string",
+        "required": false
+      },
+      {
+        "name": "end_date",
+        "type": "string",
+        "required": false
+      },
+      {
+        "name": "date",
+        "type": "string",
+        "required": false
+      },
+      {
+        "name": "range",
+        "type": "integer",
+        "required": false
+      },
+      {
+        "name": "time_zone",
+        "type": "string",
+        "required": false,
+        "default": "gmt"
+      },
+      {
+        "name": "units",
+        "type": "string",
+        "required": false,
+        "default": "english"
+      },
+      {
+        "name": "format",
+        "type": "string",
+        "required": false,
+        "default": "json"
+      },
+      {
+        "name": "application",
+        "type": "string",
+        "required": false
+      }
+    ],
+    "auth": "none",
+    "cadence": "live; product dependent",
+    "output_shape": "JSON met records",
+    "terms": "Public NOAA data; credit NOAA CO-OPS; Salinity and specific gravity observations",
+    "example_params": {
+      "product": "salinity",
+      "station": "8518750",
+      "date": "latest",
+      "time_zone": "gmt",
+      "units": "metric",
+      "format": "json"
+    },
+    "known_upstream": "2026-12-09: the live NOAA CO-OPS station inventory returned no active sensor for this data product; the representative station lists contain no station providing it."
+  },
+  {
+    "id": "coops.data.currents",
+    "service": "CO-OPS Tides and Currents",
+    "method": "GET",
+    "path": "/api/prod/datagetter",
+    "params": [
+      "product",
+      "station",
+      "begin_date",
+      "end_date",
+      "date",
+      "range",
+      "time_zone",
+      "units",
+      "format",
+      "application",
+      "bin",
+      "interval",
+      "expand"
+    ],
+    "parameters": [
+      {
+        "name": "product",
+        "type": "string",
+        "default": "currents",
+        "required": true
+      },
+      {
+        "name": "station",
+        "type": "string",
+        "required": true
+      },
+      {
+        "name": "begin_date",
+        "type": "string",
+        "required": false
+      },
+      {
+        "name": "end_date",
+        "type": "string",
+        "required": false
+      },
+      {
+        "name": "date",
+        "type": "string",
+        "required": false
+      },
+      {
+        "name": "range",
+        "type": "integer",
+        "required": false
+      },
+      {
+        "name": "time_zone",
+        "type": "string",
+        "required": false,
+        "default": "gmt"
+      },
+      {
+        "name": "units",
+        "type": "string",
+        "required": false,
+        "default": "english"
+      },
+      {
+        "name": "format",
+        "type": "string",
+        "required": false,
+        "default": "json"
+      },
+      {
+        "name": "application",
+        "type": "string",
+        "required": false
+      },
+      {
+        "name": "bin",
+        "type": "integer",
+        "required": false
+      },
+      {
+        "name": "interval",
+        "type": "string",
+        "required": false,
+        "default": "h"
+      },
+      {
+        "name": "expand",
+        "type": "string",
+        "required": false
+      }
+    ],
+    "auth": "none",
+    "cadence": "live; product dependent",
+    "output_shape": "JSON currents records",
+    "terms": "Public NOAA data; credit NOAA CO-OPS; Current meter observations",
+    "example_params": {
+      "product": "currents",
+      "station": "8518750",
+      "date": "latest",
+      "time_zone": "gmt",
+      "units": "metric",
+      "format": "json"
+    }
+  },
+  {
+    "id": "coops.data.currents_predictions",
+    "service": "CO-OPS Tides and Currents",
+    "method": "GET",
+    "path": "/api/prod/datagetter",
+    "params": [
+      "product",
+      "station",
+      "begin_date",
+      "end_date",
+      "date",
+      "range",
+      "time_zone",
+      "units",
+      "format",
+      "application",
+      "bin",
+      "interval",
+      "vel_type"
+    ],
+    "parameters": [
+      {
+        "name": "product",
+        "type": "string",
+        "default": "currents_predictions",
+        "required": true
+      },
+      {
+        "name": "station",
+        "type": "string",
+        "required": true
+      },
+      {
+        "name": "begin_date",
+        "type": "string",
+        "required": false
+      },
+      {
+        "name": "end_date",
+        "type": "string",
+        "required": false
+      },
+      {
+        "name": "date",
+        "type": "string",
+        "required": false
+      },
+      {
+        "name": "range",
+        "type": "integer",
+        "required": false
+      },
+      {
+        "name": "time_zone",
+        "type": "string",
+        "required": false,
+        "default": "gmt"
+      },
+      {
+        "name": "units",
+        "type": "string",
+        "required": false,
+        "default": "english"
+      },
+      {
+        "name": "format",
+        "type": "string",
+        "required": false,
+        "default": "json"
+      },
+      {
+        "name": "application",
+        "type": "string",
+        "required": false
+      },
+      {
+        "name": "bin",
+        "type": "integer",
+        "required": false
+      },
+      {
+        "name": "interval",
+        "type": "string",
+        "required": false,
+        "default": "max_slack"
+      },
+      {
+        "name": "vel_type",
+        "type": "string",
+        "required": false,
+        "default": "default"
+      }
+    ],
+    "auth": "none",
+    "cadence": "live; product dependent",
+    "output_shape": "JSON currents records",
+    "terms": "Public NOAA data; credit NOAA CO-OPS; Tidal current predictions",
+    "example_params": {
+      "product": "currents_predictions",
+      "station": "8518750",
+      "date": "latest",
+      "time_zone": "gmt",
+      "units": "metric",
+      "format": "json"
+    }
+  },
+  {
+    "id": "coops.data.currents_header",
+    "service": "CO-OPS Tides and Currents",
+    "method": "GET",
+    "path": "/api/prod/datagetter",
+    "params": [
+      "product",
+      "station",
+      "begin_date",
+      "end_date",
+      "date",
+      "range",
+      "time_zone",
+      "units",
+      "format",
+      "application",
+      "bin"
+    ],
+    "parameters": [
+      {
+        "name": "product",
+        "type": "string",
+        "default": "currents_header",
+        "required": true
+      },
+      {
+        "name": "station",
+        "type": "string",
+        "required": true
+      },
+      {
+        "name": "begin_date",
+        "type": "string",
+        "required": false
+      },
+      {
+        "name": "end_date",
+        "type": "string",
+        "required": false
+      },
+      {
+        "name": "date",
+        "type": "string",
+        "required": false
+      },
+      {
+        "name": "range",
+        "type": "integer",
+        "required": false
+      },
+      {
+        "name": "time_zone",
+        "type": "string",
+        "required": false,
+        "default": "gmt"
+      },
+      {
+        "name": "units",
+        "type": "string",
+        "required": false,
+        "default": "english"
+      },
+      {
+        "name": "format",
+        "type": "string",
+        "required": false,
+        "default": "json"
+      },
+      {
+        "name": "application",
+        "type": "string",
+        "required": false
+      },
+      {
+        "name": "bin",
+        "type": "integer",
+        "required": false
+      }
+    ],
+    "auth": "none",
+    "cadence": "live; product dependent",
+    "output_shape": "JSON currents records",
+    "terms": "Public NOAA data; credit NOAA CO-OPS; Current station header and deployment data",
+    "example_params": {
+      "product": "currents_header",
+      "station": "8518750",
+      "date": "latest",
+      "time_zone": "gmt",
+      "units": "metric",
+      "format": "json"
+    }
+  },
+  {
+    "id": "coops.data.ofs_water_level",
+    "service": "CO-OPS Tides and Currents",
+    "method": "GET",
+    "path": "/api/prod/datagetter",
+    "params": [
+      "product",
+      "station",
+      "begin_date",
+      "end_date",
+      "date",
+      "range",
+      "time_zone",
+      "units",
+      "format",
+      "application",
+      "datum"
+    ],
+    "parameters": [
+      {
+        "name": "product",
+        "type": "string",
+        "default": "ofs_water_level",
+        "required": true
+      },
+      {
+        "name": "station",
+        "type": "string",
+        "required": true
+      },
+      {
+        "name": "begin_date",
+        "type": "string",
+        "required": false
+      },
+      {
+        "name": "end_date",
+        "type": "string",
+        "required": false
+      },
+      {
+        "name": "date",
+        "type": "string",
+        "required": false
+      },
+      {
+        "name": "range",
+        "type": "integer",
+        "required": false
+      },
+      {
+        "name": "time_zone",
+        "type": "string",
+        "required": false,
+        "default": "gmt"
+      },
+      {
+        "name": "units",
+        "type": "string",
+        "required": false,
+        "default": "english"
+      },
+      {
+        "name": "format",
+        "type": "string",
+        "required": false,
+        "default": "json"
+      },
+      {
+        "name": "application",
+        "type": "string",
+        "required": false
+      },
+      {
+        "name": "datum",
+        "type": "string",
+        "required": true
+      }
+    ],
+    "auth": "none",
+    "cadence": "live; product dependent",
+    "output_shape": "JSON ofs records",
+    "terms": "Public NOAA data; credit NOAA CO-OPS; Operational Forecast System water level guidance",
+    "example_params": {
+      "product": "ofs_water_level",
+      "station": "8518750",
+      "date": "latest",
+      "time_zone": "gmt",
+      "units": "metric",
+      "format": "json",
+      "datum": "MLLW"
+    }
+  },
+  {
+    "id": "coops.metadata.stations",
+    "service": "CO-OPS Metadata API",
+    "method": "GET",
+    "path": "/mdapi/prod/webapi/stations.json",
+    "params": [
+      "type",
+      "units",
+      "expand",
+      "state",
+      "affiliation",
+      "ons",
+      "tidepredictions",
+      "format"
+    ],
+    "parameters": [
+      {
+        "name": "type",
+        "type": "string",
+        "required": false
+      },
+      {
+        "name": "units",
+        "type": "string",
+        "required": false,
+        "default": "english"
+      },
+      {
+        "name": "expand",
+        "type": "string",
+        "required": false
+      },
+      {
+        "name": "state",
+        "type": "string",
+        "required": false
+      },
+      {
+        "name": "affiliation",
+        "type": "string",
+        "required": false
+      },
+      {
+        "name": "ons",
+        "type": "boolean",
+        "required": false
+      },
+      {
+        "name": "tidepredictions",
+        "type": "boolean",
+        "required": false
+      },
+      {
+        "name": "format",
+        "type": "string",
+        "required": false,
+        "default": "json"
+      }
+    ],
+    "auth": "none",
+    "cadence": "live; product dependent",
+    "output_shape": "JSON station collection",
+    "terms": "Public NOAA data; credit NOAA CO-OPS",
+    "example_params": {}
+  },
+  {
+    "id": "coops.metadata.station",
+    "service": "CO-OPS Metadata API",
+    "method": "GET",
+    "path": "/mdapi/prod/webapi/stations/{station}.json",
+    "params": [
+      "station",
+      "units",
+      "expand",
+      "radius",
+      "bin",
+      "format"
+    ],
+    "parameters": [
+      {
+        "name": "station",
+        "type": "string",
+        "required": true
+      },
+      {
+        "name": "units",
+        "type": "string",
+        "required": false,
+        "default": "english"
+      },
+      {
+        "name": "expand",
+        "type": "string",
+        "required": false
+      },
+      {
+        "name": "radius",
+        "type": "number",
+        "required": false
+      },
+      {
+        "name": "bin",
+        "type": "integer",
+        "required": false
+      },
+      {
+        "name": "format",
+        "type": "string",
+        "required": false,
+        "default": "json"
+      }
+    ],
+    "auth": "none",
+    "cadence": "live; product dependent",
+    "output_shape": "JSON station record",
+    "terms": "Public NOAA data; credit NOAA CO-OPS",
+    "example_params": {
+      "station": "8518750"
+    }
+  },
+  {
+    "id": "coops.metadata.datums",
+    "service": "CO-OPS Metadata API",
+    "method": "GET",
+    "path": "/mdapi/prod/webapi/stations/{station}/datums.json",
+    "params": [
+      "station",
+      "units",
+      "bin",
+      "radius",
+      "format"
+    ],
+    "parameters": [
+      {
+        "name": "station",
+        "type": "string",
+        "required": true
+      },
+      {
+        "name": "units",
+        "type": "string",
+        "required": false,
+        "default": "english"
+      },
+      {
+        "name": "bin",
+        "type": "integer",
+        "required": false
+      },
+      {
+        "name": "radius",
+        "type": "number",
+        "required": false
+      },
+      {
+        "name": "format",
+        "type": "string",
+        "required": false,
+        "default": "json"
+      }
+    ],
+    "auth": "none",
+    "cadence": "live; product dependent",
+    "output_shape": "JSON datums resource",
+    "terms": "Public NOAA data; credit NOAA CO-OPS",
+    "example_params": {
+      "station": "8518750"
+    }
+  },
+  {
+    "id": "coops.metadata.supersededdatums",
+    "service": "CO-OPS Metadata API",
+    "method": "GET",
+    "path": "/mdapi/prod/webapi/stations/{station}/supersededdatums.json",
+    "params": [
+      "station",
+      "units",
+      "bin",
+      "radius",
+      "format"
+    ],
+    "parameters": [
+      {
+        "name": "station",
+        "type": "string",
+        "required": true
+      },
+      {
+        "name": "units",
+        "type": "string",
+        "required": false,
+        "default": "english"
+      },
+      {
+        "name": "bin",
+        "type": "integer",
+        "required": false
+      },
+      {
+        "name": "radius",
+        "type": "number",
+        "required": false
+      },
+      {
+        "name": "format",
+        "type": "string",
+        "required": false,
+        "default": "json"
+      }
+    ],
+    "auth": "none",
+    "cadence": "live; product dependent",
+    "output_shape": "JSON supersededdatums resource",
+    "terms": "Public NOAA data; credit NOAA CO-OPS",
+    "example_params": {
+      "station": "8518750"
+    }
+  },
+  {
+    "id": "coops.metadata.harcon",
+    "service": "CO-OPS Metadata API",
+    "method": "GET",
+    "path": "/mdapi/prod/webapi/stations/{station}/harcon.json",
+    "params": [
+      "station",
+      "units",
+      "bin",
+      "radius",
+      "format"
+    ],
+    "parameters": [
+      {
+        "name": "station",
+        "type": "string",
+        "required": true
+      },
+      {
+        "name": "units",
+        "type": "string",
+        "required": false,
+        "default": "english"
+      },
+      {
+        "name": "bin",
+        "type": "integer",
+        "required": false
+      },
+      {
+        "name": "radius",
+        "type": "number",
+        "required": false
+      },
+      {
+        "name": "format",
+        "type": "string",
+        "required": false,
+        "default": "json"
+      }
+    ],
+    "auth": "none",
+    "cadence": "live; product dependent",
+    "output_shape": "JSON harcon resource",
+    "terms": "Public NOAA data; credit NOAA CO-OPS",
+    "example_params": {
+      "station": "8518750"
+    }
+  },
+  {
+    "id": "coops.metadata.sensors",
+    "service": "CO-OPS Metadata API",
+    "method": "GET",
+    "path": "/mdapi/prod/webapi/stations/{station}/sensors.json",
+    "params": [
+      "station",
+      "units",
+      "bin",
+      "radius",
+      "format"
+    ],
+    "parameters": [
+      {
+        "name": "station",
+        "type": "string",
+        "required": true
+      },
+      {
+        "name": "units",
+        "type": "string",
+        "required": false,
+        "default": "english"
+      },
+      {
+        "name": "bin",
+        "type": "integer",
+        "required": false
+      },
+      {
+        "name": "radius",
+        "type": "number",
+        "required": false
+      },
+      {
+        "name": "format",
+        "type": "string",
+        "required": false,
+        "default": "json"
+      }
+    ],
+    "auth": "none",
+    "cadence": "live; product dependent",
+    "output_shape": "JSON sensors resource",
+    "terms": "Public NOAA data; credit NOAA CO-OPS",
+    "example_params": {
+      "station": "8518750"
+    }
+  },
+  {
+    "id": "coops.metadata.details",
+    "service": "CO-OPS Metadata API",
+    "method": "GET",
+    "path": "/mdapi/prod/webapi/stations/{station}/details.json",
+    "params": [
+      "station",
+      "units",
+      "bin",
+      "radius",
+      "format"
+    ],
+    "parameters": [
+      {
+        "name": "station",
+        "type": "string",
+        "required": true
+      },
+      {
+        "name": "units",
+        "type": "string",
+        "required": false,
+        "default": "english"
+      },
+      {
+        "name": "bin",
+        "type": "integer",
+        "required": false
+      },
+      {
+        "name": "radius",
+        "type": "number",
+        "required": false
+      },
+      {
+        "name": "format",
+        "type": "string",
+        "required": false,
+        "default": "json"
+      }
+    ],
+    "auth": "none",
+    "cadence": "live; product dependent",
+    "output_shape": "JSON details resource",
+    "terms": "Public NOAA data; credit NOAA CO-OPS",
+    "example_params": {
+      "station": "8518750"
+    }
+  },
+  {
+    "id": "coops.metadata.notices",
+    "service": "CO-OPS Metadata API",
+    "method": "GET",
+    "path": "/mdapi/prod/webapi/stations/{station}/notices.json",
+    "params": [
+      "station",
+      "units",
+      "bin",
+      "radius",
+      "format"
+    ],
+    "parameters": [
+      {
+        "name": "station",
+        "type": "string",
+        "required": true
+      },
+      {
+        "name": "units",
+        "type": "string",
+        "required": false,
+        "default": "english"
+      },
+      {
+        "name": "bin",
+        "type": "integer",
+        "required": false
+      },
+      {
+        "name": "radius",
+        "type": "number",
+        "required": false
+      },
+      {
+        "name": "format",
+        "type": "string",
+        "required": false,
+        "default": "json"
+      }
+    ],
+    "auth": "none",
+    "cadence": "live; product dependent",
+    "output_shape": "JSON notices resource",
+    "terms": "Public NOAA data; credit NOAA CO-OPS",
+    "example_params": {
+      "station": "8518750"
+    }
+  },
+  {
+    "id": "coops.metadata.disclaimers",
+    "service": "CO-OPS Metadata API",
+    "method": "GET",
+    "path": "/mdapi/prod/webapi/stations/{station}/disclaimers.json",
+    "params": [
+      "station",
+      "units",
+      "bin",
+      "radius",
+      "format"
+    ],
+    "parameters": [
+      {
+        "name": "station",
+        "type": "string",
+        "required": true
+      },
+      {
+        "name": "units",
+        "type": "string",
+        "required": false,
+        "default": "english"
+      },
+      {
+        "name": "bin",
+        "type": "integer",
+        "required": false
+      },
+      {
+        "name": "radius",
+        "type": "number",
+        "required": false
+      },
+      {
+        "name": "format",
+        "type": "string",
+        "required": false,
+        "default": "json"
+      }
+    ],
+    "auth": "none",
+    "cadence": "live; product dependent",
+    "output_shape": "JSON disclaimers resource",
+    "terms": "Public NOAA data; credit NOAA CO-OPS",
+    "example_params": {
+      "station": "8518750"
+    }
+  },
+  {
+    "id": "coops.metadata.benchmarks",
+    "service": "CO-OPS Metadata API",
+    "method": "GET",
+    "path": "/mdapi/prod/webapi/stations/{station}/benchmarks.json",
+    "params": [
+      "station",
+      "units",
+      "bin",
+      "radius",
+      "format"
+    ],
+    "parameters": [
+      {
+        "name": "station",
+        "type": "string",
+        "required": true
+      },
+      {
+        "name": "units",
+        "type": "string",
+        "required": false,
+        "default": "english"
+      },
+      {
+        "name": "bin",
+        "type": "integer",
+        "required": false
+      },
+      {
+        "name": "radius",
+        "type": "number",
+        "required": false
+      },
+      {
+        "name": "format",
+        "type": "string",
+        "required": false,
+        "default": "json"
+      }
+    ],
+    "auth": "none",
+    "cadence": "live; product dependent",
+    "output_shape": "JSON benchmarks resource",
+    "terms": "Public NOAA data; credit NOAA CO-OPS",
+    "example_params": {
+      "station": "8518750"
+    }
+  },
+  {
+    "id": "coops.metadata.tidepredoffsets",
+    "service": "CO-OPS Metadata API",
+    "method": "GET",
+    "path": "/mdapi/prod/webapi/stations/{station}/tidepredoffsets.json",
+    "params": [
+      "station",
+      "units",
+      "bin",
+      "radius",
+      "format"
+    ],
+    "parameters": [
+      {
+        "name": "station",
+        "type": "string",
+        "required": true
+      },
+      {
+        "name": "units",
+        "type": "string",
+        "required": false,
+        "default": "english"
+      },
+      {
+        "name": "bin",
+        "type": "integer",
+        "required": false
+      },
+      {
+        "name": "radius",
+        "type": "number",
+        "required": false
+      },
+      {
+        "name": "format",
+        "type": "string",
+        "required": false,
+        "default": "json"
+      }
+    ],
+    "auth": "none",
+    "cadence": "live; product dependent",
+    "output_shape": "JSON tidepredoffsets resource",
+    "terms": "Public NOAA data; credit NOAA CO-OPS",
+    "example_params": {
+      "station": "8518750"
+    }
+  },
+  {
+    "id": "coops.metadata.floodlevels",
+    "service": "CO-OPS Metadata API",
+    "method": "GET",
+    "path": "/mdapi/prod/webapi/stations/{station}/floodlevels.json",
+    "params": [
+      "station",
+      "units",
+      "bin",
+      "radius",
+      "format"
+    ],
+    "parameters": [
+      {
+        "name": "station",
+        "type": "string",
+        "required": true
+      },
+      {
+        "name": "units",
+        "type": "string",
+        "required": false,
+        "default": "english"
+      },
+      {
+        "name": "bin",
+        "type": "integer",
+        "required": false
+      },
+      {
+        "name": "radius",
+        "type": "number",
+        "required": false
+      },
+      {
+        "name": "format",
+        "type": "string",
+        "required": false,
+        "default": "json"
+      }
+    ],
+    "auth": "none",
+    "cadence": "live; product dependent",
+    "output_shape": "JSON floodlevels resource",
+    "terms": "Public NOAA data; credit NOAA CO-OPS",
+    "example_params": {
+      "station": "8518750"
+    }
+  },
+  {
+    "id": "coops.metadata.bins",
+    "service": "CO-OPS Metadata API",
+    "method": "GET",
+    "path": "/mdapi/prod/webapi/stations/{station}/bins.json",
+    "params": [
+      "station",
+      "units",
+      "bin",
+      "radius",
+      "format"
+    ],
+    "parameters": [
+      {
+        "name": "station",
+        "type": "string",
+        "required": true
+      },
+      {
+        "name": "units",
+        "type": "string",
+        "required": false,
+        "default": "english"
+      },
+      {
+        "name": "bin",
+        "type": "integer",
+        "required": false
+      },
+      {
+        "name": "radius",
+        "type": "number",
+        "required": false
+      },
+      {
+        "name": "format",
+        "type": "string",
+        "required": false,
+        "default": "json"
+      }
+    ],
+    "auth": "none",
+    "cadence": "live; product dependent",
+    "output_shape": "JSON bins resource",
+    "terms": "Public NOAA data; credit NOAA CO-OPS",
+    "example_params": {
+      "station": "8518750"
+    }
+  },
+  {
+    "id": "coops.metadata.deployments",
+    "service": "CO-OPS Metadata API",
+    "method": "GET",
+    "path": "/mdapi/prod/webapi/stations/{station}/deployments.json",
+    "params": [
+      "station",
+      "units",
+      "bin",
+      "radius",
+      "format"
+    ],
+    "parameters": [
+      {
+        "name": "station",
+        "type": "string",
+        "required": true
+      },
+      {
+        "name": "units",
+        "type": "string",
+        "required": false,
+        "default": "english"
+      },
+      {
+        "name": "bin",
+        "type": "integer",
+        "required": false
+      },
+      {
+        "name": "radius",
+        "type": "number",
+        "required": false
+      },
+      {
+        "name": "format",
+        "type": "string",
+        "required": false,
+        "default": "json"
+      }
+    ],
+    "auth": "none",
+    "cadence": "live; product dependent",
+    "output_shape": "JSON deployments resource",
+    "terms": "Public NOAA data; credit NOAA CO-OPS",
+    "example_params": {
+      "station": "8518750"
+    }
+  },
+  {
+    "id": "coops.metadata.currentpredictionoffsets",
+    "service": "CO-OPS Metadata API",
+    "method": "GET",
+    "path": "/mdapi/prod/webapi/stations/{station}/currentpredictionoffsets.json",
+    "params": [
+      "station",
+      "units",
+      "bin",
+      "radius",
+      "format"
+    ],
+    "parameters": [
+      {
+        "name": "station",
+        "type": "string",
+        "required": true
+      },
+      {
+        "name": "units",
+        "type": "string",
+        "required": false,
+        "default": "english"
+      },
+      {
+        "name": "bin",
+        "type": "integer",
+        "required": false
+      },
+      {
+        "name": "radius",
+        "type": "number",
+        "required": false
+      },
+      {
+        "name": "format",
+        "type": "string",
+        "required": false,
+        "default": "json"
+      }
+    ],
+    "auth": "none",
+    "cadence": "live; product dependent",
+    "output_shape": "JSON currentpredictionoffsets resource",
+    "terms": "Public NOAA data; credit NOAA CO-OPS",
+    "example_params": {
+      "station": "8518750"
+    },
+    "known_upstream": "2026-12-09: NOAA CO-OPS returned HTTP 404 for this documented metadata resource across the live station list, including stations advertised as current stations."
+  },
+  {
+    "id": "coops.metadata.products",
+    "service": "CO-OPS Metadata API",
+    "method": "GET",
+    "path": "/mdapi/prod/webapi/stations/{station}/products.json",
+    "params": [
+      "station",
+      "units",
+      "bin",
+      "radius",
+      "format"
+    ],
+    "parameters": [
+      {
+        "name": "station",
+        "type": "string",
+        "required": true
+      },
+      {
+        "name": "units",
+        "type": "string",
+        "required": false,
+        "default": "english"
+      },
+      {
+        "name": "bin",
+        "type": "integer",
+        "required": false
+      },
+      {
+        "name": "radius",
+        "type": "number",
+        "required": false
+      },
+      {
+        "name": "format",
+        "type": "string",
+        "required": false,
+        "default": "json"
+      }
+    ],
+    "auth": "none",
+    "cadence": "live; product dependent",
+    "output_shape": "JSON products resource",
+    "terms": "Public NOAA data; credit NOAA CO-OPS",
+    "example_params": {
+      "station": "8518750"
+    }
+  },
+  {
+    "id": "coops.metadata.nearby",
+    "service": "CO-OPS Metadata API",
+    "method": "GET",
+    "path": "/mdapi/prod/webapi/stations/{station}/nearby.json",
+    "params": [
+      "station",
+      "units",
+      "bin",
+      "radius",
+      "format"
+    ],
+    "parameters": [
+      {
+        "name": "station",
+        "type": "string",
+        "required": true
+      },
+      {
+        "name": "units",
+        "type": "string",
+        "required": false,
+        "default": "english"
+      },
+      {
+        "name": "bin",
+        "type": "integer",
+        "required": false
+      },
+      {
+        "name": "radius",
+        "type": "number",
+        "required": false
+      },
+      {
+        "name": "format",
+        "type": "string",
+        "required": false,
+        "default": "json"
+      }
+    ],
+    "auth": "none",
+    "cadence": "live; product dependent",
+    "output_shape": "JSON nearby resource",
+    "terms": "Public NOAA data; credit NOAA CO-OPS",
+    "example_params": {
+      "station": "8518750"
+    }
+  },
+  {
+    "id": "coops.metadata.ports",
+    "service": "CO-OPS Metadata API",
+    "method": "GET",
+    "path": "/mdapi/prod/webapi/ports.json",
+    "params": [
+      "format"
+    ],
+    "parameters": [
+      {
+        "name": "format",
+        "type": "string",
+        "required": false,
+        "default": "json"
+      }
+    ],
+    "auth": "none",
+    "cadence": "live; product dependent",
+    "output_shape": "JSON PORTS collection",
+    "terms": "Public NOAA data; credit NOAA CO-OPS",
+    "example_params": {}
+  },
+  {
+    "id": "coops.metadata.portsstations",
+    "service": "CO-OPS Metadata API",
+    "method": "GET",
+    "path": "/mdapi/prod/webapi/portsstation.json",
+    "params": [
+      "ports",
+      "format"
+    ],
+    "parameters": [
+      {
+        "name": "ports",
+        "type": "string",
+        "required": false
+      },
+      {
+        "name": "format",
+        "type": "string",
+        "required": false,
+        "default": "json"
+      }
+    ],
+    "auth": "none",
+    "cadence": "live; product dependent",
+    "output_shape": "JSON PORTS station collection",
+    "terms": "Public NOAA data; credit NOAA CO-OPS",
+    "example_params": {}
+  },
+  {
+    "id": "coops.metadata.portsplots",
+    "service": "CO-OPS Metadata API",
+    "method": "GET",
+    "path": "/mdapi/prod/webapi/portsplots.json",
+    "params": [
+      "format"
+    ],
+    "parameters": [
+      {
+        "name": "format",
+        "type": "string",
+        "required": false,
+        "default": "json"
+      }
+    ],
+    "auth": "none",
+    "cadence": "live; product dependent",
+    "output_shape": "JSON PORTS plot collection",
+    "terms": "Public NOAA data; credit NOAA CO-OPS",
+    "example_params": {}
+  },
+  {
+    "id": "coops.metadata.portsplot",
+    "service": "CO-OPS Metadata API",
+    "method": "GET",
+    "path": "/mdapi/prod/webapi/portsplots/{station}.json",
+    "params": [
+      "station",
+      "format"
+    ],
+    "parameters": [
+      {
+        "name": "station",
+        "type": "string",
+        "required": true
+      },
+      {
+        "name": "format",
+        "type": "string",
+        "required": false,
+        "default": "json"
+      }
+    ],
+    "auth": "none",
+    "cadence": "live; product dependent",
+    "output_shape": "JSON PORTS plot record",
+    "terms": "Public NOAA data; credit NOAA CO-OPS",
+    "example_params": {
+      "station": "8518750"
+    }
+  },
+  {
+    "id": "coops.metadata.mode",
+    "service": "CO-OPS Metadata API",
+    "method": "GET",
+    "path": "/mdapi/prod/webapi/mode.json",
+    "params": [
+      "format"
+    ],
+    "parameters": [
+      {
+        "name": "format",
+        "type": "string",
+        "required": false,
+        "default": "json"
+      }
+    ],
+    "auth": "none",
+    "cadence": "live; product dependent",
+    "output_shape": "JSON CO-OPS operational mode",
+    "terms": "Public NOAA data; credit NOAA CO-OPS",
+    "example_params": {}
+  },
+  {
+    "id": "coops.data.currents_survey",
+    "service": "CO-OPS Tides and Currents",
+    "method": "GET",
+    "path": "/api/prod/datagetter",
+    "params": [
+      "product",
+      "station",
+      "begin_date",
+      "end_date",
+      "time_zone",
+      "units",
+      "format",
+      "application",
+      "bin"
+    ],
+    "parameters": [
+      {
+        "name": "product",
+        "type": "string",
+        "default": "currents_survey",
+        "required": true
+      },
+      {
+        "name": "station",
+        "type": "string",
+        "required": true
+      },
+      {
+        "name": "begin_date",
+        "type": "string",
+        "required": false
+      },
+      {
+        "name": "end_date",
+        "type": "string",
+        "required": false
+      },
+      {
+        "name": "time_zone",
+        "type": "string",
+        "default": "gmt",
+        "required": false
+      },
+      {
+        "name": "units",
+        "type": "string",
+        "default": "english",
+        "required": false
+      },
+      {
+        "name": "format",
+        "type": "string",
+        "default": "json",
+        "required": false
+      },
+      {
+        "name": "application",
+        "type": "string",
+        "required": false
+      },
+      {
+        "name": "bin",
+        "type": "integer",
+        "required": false
+      }
+    ],
+    "auth": "none",
+    "cadence": "live; product dependent",
+    "output_shape": "JSON currents records",
+    "terms": "Public NOAA data; credit NOAA CO-OPS; Historical current meter survey observations",
+    "example_params": {
+      "product": "currents_survey",
+      "station": "8518750",
+      "time_zone": "gmt",
+      "units": "metric",
+      "format": "json"
+    },
+    "known_upstream": "2026-12-09: NOAA CO-OPS returned HTTP 400 Wrong Product for the documented currents_survey product at a live station returned by the currents station list."
+  },
+  {
+    "id": "coops.data.partner_water_level",
+    "service": "CO-OPS Tides and Currents",
+    "method": "GET",
+    "path": "/api/prod/datagetter",
+    "params": [
+      "product",
+      "station",
+      "begin_date",
+      "end_date",
+      "time_zone",
+      "units",
+      "format",
+      "application",
+      "datum"
+    ],
+    "parameters": [
+      {
+        "name": "product",
+        "type": "string",
+        "default": "partner_water_level",
+        "required": true
+      },
+      {
+        "name": "station",
+        "type": "string",
+        "required": true
+      },
+      {
+        "name": "begin_date",
+        "type": "string",
+        "required": false
+      },
+      {
+        "name": "end_date",
+        "type": "string",
+        "required": false
+      },
+      {
+        "name": "time_zone",
+        "type": "string",
+        "default": "gmt",
+        "required": false
+      },
+      {
+        "name": "units",
+        "type": "string",
+        "default": "english",
+        "required": false
+      },
+      {
+        "name": "format",
+        "type": "string",
+        "default": "json",
+        "required": false
+      },
+      {
+        "name": "application",
+        "type": "string",
+        "required": false
+      },
+      {
+        "name": "datum",
+        "type": "string",
+        "required": true
+      }
+    ],
+    "auth": "none",
+    "cadence": "live; product dependent",
+    "output_shape": "JSON waterLevel records",
+    "terms": "Public NOAA data; credit NOAA CO-OPS; Partner-provided water level observations",
+    "example_params": {
+      "product": "partner_water_level",
+      "station": "8518750",
+      "time_zone": "gmt",
+      "units": "metric",
+      "format": "json",
+      "datum": "MLLW"
+    },
+    "known_upstream": "2026-12-09: NOAA CO-OPS returned a JSON no-data error for partner_water_level at The Battery; this sample product has no current upstream data."
+  }
+]

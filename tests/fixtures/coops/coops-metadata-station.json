@@ -1,0 +1,14 @@
+{
+  "endpoint_id": "coops.metadata.station",
+  "service": "CO-OPS Metadata API",
+  "sample": {
+    "stations": [
+      {
+        "id": "8518750",
+        "name": "The Battery",
+        "lat": 40.7,
+        "lng": -74.0
+      }
+    ]
+  }
+}

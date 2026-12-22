@@ -1,0 +1,5 @@
+{
+  "endpoint_id": "nowcoast.wfs.capabilities",
+  "service": "nowCOAST GeoServer OGC",
+  "sample": "<WFS_Capabilities version=\"2.0.0\"/>"
+}

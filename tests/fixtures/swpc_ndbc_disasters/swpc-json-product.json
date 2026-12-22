@@ -1,0 +1,4 @@
+{
+  "endpoint_id": "swpc.json-product",
+  "sample": [["time_tag", "kp"], ["2026-01-01 00:00:00.000", "2.0"]]
+}

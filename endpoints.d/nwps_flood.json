@@ -1,0 +1,310 @@
+[
+  {
+    "id": "nwps-flood.gauges",
+    "service": "NWPS water API",
+    "method": "GET",
+    "path": "/nwps/v1/gauges",
+    "params": [
+      "bbox.xmin",
+      "bbox.ymin",
+      "bbox.xmax",
+      "bbox.ymax",
+      "srid",
+      "catfim"
+    ],
+    "auth": "none",
+    "cadence": "live",
+    "output_shape": "JSON gauge collection with current stage and flood-category fields",
+    "terms": "Public NOAA data; credit NOAA/NWS",
+    "example_params": {
+      "bbox.xmin": -75,
+      "bbox.ymin": 39,
+      "bbox.xmax": -74,
+      "bbox.ymax": 40
+    }
+  },
+  {
+    "id": "nwps-flood.gauge",
+    "service": "NWPS water API",
+    "method": "GET",
+    "path": "/nwps/v1/gauges/{identifier}",
+    "params": [
+      "identifier"
+    ],
+    "auth": "none",
+    "cadence": "live",
+    "output_shape": "JSON gauge metadata, status, and minor/moderate/major/action flood categories",
+    "terms": "Public NOAA data; credit NOAA/NWS",
+    "example_params": {
+      "identifier": "PHBP1"
+    }
+  },
+  {
+    "id": "nwps-flood.gauges-raag",
+    "service": "NWPS water API",
+    "method": "POST",
+    "path": "/nwps/v1/gauges/raag",
+    "params": [
+      "*"
+    ],
+    "auth": "none",
+    "cadence": "live",
+    "output_shape": "JSON upstream/downstream gauge results",
+    "terms": "Public NOAA data; credit NOAA/NWS",
+    "example_params": {
+      "rivers": [
+        "PHBP1"
+      ]
+    }
+  },
+  {
+    "id": "nwps-flood.monitor",
+    "service": "NWPS water API",
+    "method": "GET",
+    "path": "/nwps/v1/monitor",
+    "params": [],
+    "auth": "none",
+    "cadence": "live",
+    "output_shape": "JSON NWPS service health and data status",
+    "terms": "Public NOAA data; credit NOAA/NWS",
+    "example_params": {}
+  },
+  {
+    "id": "nwps-flood.ratings",
+    "service": "NWPS water API",
+    "method": "GET",
+    "path": "/nwps/v1/gauges/{identifier}/ratings",
+    "params": [
+      "identifier",
+      "limit",
+      "sort",
+      "onlyTenths"
+    ],
+    "auth": "none",
+    "cadence": "live",
+    "output_shape": "JSON gauge rating curve",
+    "terms": "Public NOAA data; credit NOAA/NWS",
+    "example_params": {
+      "identifier": "PHBP1",
+      "limit": 1
+    }
+  },
+  {
+    "id": "nwps-flood.riverflow",
+    "service": "NWPS water API",
+    "method": "GET",
+    "path": "/nwps/v1/gauges/{identifier}/riverflow",
+    "params": [
+      "identifier"
+    ],
+    "auth": "none",
+    "cadence": "live",
+    "output_shape": "JSON upstream and downstream gauges",
+    "terms": "Public NOAA data; credit NOAA/NWS",
+    "example_params": {
+      "identifier": "PHBP1"
+    }
+  },
+  {
+    "id": "nwps-flood.stageflow",
+    "service": "NWPS water API",
+    "method": "GET",
+    "path": "/nwps/v1/gauges/{identifier}/stageflow",
+    "params": [
+      "identifier"
+    ],
+    "auth": "none",
+    "cadence": "live",
+    "output_shape": "JSON stage and flow series",
+    "terms": "Public NOAA data; credit NOAA/NWS",
+    "example_params": {
+      "identifier": "PHBP1"
+    }
+  },
+  {
+    "id": "nwps-flood.stageflow-product",
+    "service": "NWPS water API",
+    "method": "GET",
+    "path": "/nwps/v1/gauges/{identifier}/stageflow/{product}",
+    "params": [
+      "identifier",
+      "product"
+    ],
+    "auth": "none",
+    "cadence": "live",
+    "output_shape": "JSON observed or forecast stage and flow series",
+    "terms": "Public NOAA data; credit NOAA/NWS",
+    "example_params": {
+      "identifier": "PHBP1",
+      "product": "observed"
+    }
+  },
+  {
+    "id": "nwps-flood.product-stageflow",
+    "service": "NWPS water API",
+    "method": "GET",
+    "path": "/nwps/v1/products/stageflow/{identifier}/{pedts}",
+    "params": [
+      "identifier",
+      "pedts"
+    ],
+    "auth": "none",
+    "cadence": "live",
+    "output_shape": "JSON stage/flow product data",
+    "terms": "Public NOAA data; credit NOAA/NWS",
+    "example_params": {
+      "identifier": "PHBP1",
+      "pedts": "HGIRG"
+    }
+  },
+  {
+    "id": "nwps-flood.reach",
+    "service": "NWPS water API",
+    "method": "GET",
+    "path": "/nwps/v1/reaches/{reachId}",
+    "params": [
+      "reachId"
+    ],
+    "auth": "none",
+    "cadence": "live",
+    "output_shape": "JSON reach metadata",
+    "terms": "Public NOAA data; credit NOAA/NWS",
+    "example_params": {
+      "reachId": "01010002000001"
+    },
+    "known_upstream": "2026-12-16: NOAA NWPS returned HTTP 503 for reach metadata/streamflow; the current OpenAPI spec still documents this path and parameters."
+  },
+  {
+    "id": "nwps-flood.reach-streamflow",
+    "service": "NWPS water API",
+    "method": "GET",
+    "path": "/nwps/v1/reaches/{reachId}/streamflow",
+    "params": [
+      "reachId",
+      "series"
+    ],
+    "auth": "none",
+    "cadence": "live",
+    "output_shape": "JSON reach streamflow forecast",
+    "terms": "Public NOAA data; credit NOAA/NWS",
+    "example_params": {
+      "reachId": "01010002000001"
+    },
+    "known_upstream": "2026-12-16: NOAA NWPS returned HTTP 503 for reach metadata/streamflow; the current OpenAPI spec still documents this path and parameters."
+  },
+  {
+    "id": "nwps-flood.ocm-slr",
+    "service": "NOAA OCM sea level rise",
+    "method": "GET",
+    "path": "/arcgis/rest/services/dc_slr/slr_{feet}ft/MapServer/0/query",
+    "params": [
+      "feet",
+      "geometry",
+      "geometryType",
+      "inSR",
+      "spatialRel",
+      "outFields",
+      "returnGeometry",
+      "f"
+    ],
+    "auth": "none",
+    "cadence": "scenario data",
+    "output_shape": "ArcGIS FeatureSet JSON for the selected sea-level-rise height",
+    "terms": "Public NOAA data; cite NOAA Office for Coastal Management",
+    "example_params": {
+      "feet": 10,
+      "outFields": "*",
+      "f": "json",
+      "returnGeometry": false
+    }
+  },
+  {
+    "id": "nwps-flood.ocm-coastal-flood",
+    "service": "NOAA OCM coastal flood services",
+    "method": "GET",
+    "path": "/arcgisdev/rest/services/FloodExposureMapper/CFEM_CoastalFloodHazardComposite/MapServer/export",
+    "params": [
+      "bbox",
+      "size",
+      "format",
+      "f"
+    ],
+    "auth": "none",
+    "cadence": "scenario data",
+    "output_shape": "ArcGIS map export metadata",
+    "terms": "Public NOAA data; cite NOAA Office for Coastal Management",
+    "example_params": {
+      "bbox": "-75,39,-74,40",
+      "size": "256,256",
+      "format": "png",
+      "f": "json"
+    }
+  },
+  {
+    "id": "nwps-flood.nowcoast-query",
+    "service": "nowCOAST GeoServer OGC",
+    "method": "GET",
+    "path": "/geoserver/ows",
+    "params": [
+      "service",
+      "version",
+      "request",
+      "typeNames",
+      "outputFormat",
+      "count",
+      "bbox",
+      "srsName",
+      "cql_filter",
+      "propertyName"
+    ],
+    "auth": "none",
+    "cadence": "live; layer dependent",
+    "output_shape": "WFS FeatureCollection",
+    "terms": "Public NOAA data; cite NOAA nowCOAST",
+    "example_params": {
+      "service": "WFS",
+      "version": "2.0.0",
+      "request": "GetFeature",
+      "typeNames": "stofs2d:stofs2d_cwl_stations",
+      "outputFormat": "application/json",
+      "count": 1
+    }
+  },
+  {
+    "id": "nwps-flood.nowcoast-export",
+    "service": "nowCOAST GeoServer OGC",
+    "method": "GET",
+    "path": "/geoserver/ows",
+    "params": [
+      "service",
+      "version",
+      "request",
+      "layers",
+      "bbox",
+      "width",
+      "height",
+      "srs",
+      "format",
+      "transparent",
+      "styles",
+      "time"
+    ],
+    "auth": "none",
+    "cadence": "live; layer dependent",
+    "output_shape": "WMS map image",
+    "terms": "Public NOAA data; cite NOAA nowCOAST",
+    "example_params": {
+      "service": "WMS",
+      "version": "1.1.1",
+      "request": "GetMap",
+      "layers": "weather_radar:conus_base_reflectivity_mosaic",
+      "bbox": "-75,39,-74,40",
+      "width": 256,
+      "height": 256,
+      "srs": "EPSG:4326",
+      "format": "image/png",
+      "transparent": true,
+      "styles": ""
+    }
+  }
+]

@@ -1,0 +1,16 @@
+{
+  "endpoint_id": "nwps-flood.gauges",
+  "sample": {
+    "gauges": [
+      {
+        "lid": "PHBP1",
+        "status": {
+          "observed": {
+            "primary": 7.2,
+            "floodCategory": "minor"
+          }
+        }
+      }
+    ]
+  }
+}

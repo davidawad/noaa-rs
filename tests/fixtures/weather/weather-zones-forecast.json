@@ -1,0 +1,18 @@
+{
+  "endpoint_id": "weather.zones.forecast",
+  "service": "api.weather.gov",
+  "request_path": "/zones/{type}/{zone_id}/forecast",
+  "output_shape": "Feature<ZoneForecast>",
+  "sample": {
+    "@context": [
+      "https://geojson.org/geojson-ld/geojson-context.jsonld"
+    ],
+    "id": "https://api.weather.gov/example/synthetic",
+    "type": "Feature",
+    "geometry": null,
+    "properties": {
+      "id": "synthetic-1",
+      "name": "Synthetic NOAA/NWS observation"
+    }
+  }
+}

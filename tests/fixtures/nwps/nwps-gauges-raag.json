@@ -1,0 +1,8 @@
+{
+  "endpoint_id": "nwps.gauges-raag",
+  "service": "NWPS water API",
+  "sample": {
+    "rivers": [],
+    "statusCode": 200
+  }
+}

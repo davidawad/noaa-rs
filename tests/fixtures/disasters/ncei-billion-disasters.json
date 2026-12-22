@@ -1,0 +1,5 @@
+{
+  "endpoint_id": "ncei.billion-disasters",
+  "service": "NOAA Billion-Dollar Disasters",
+  "sample": "Name,Disaster,Begin Date,End Date\nExample,Storm,2024-01-01,2024-01-02\n"
+}

@@ -1,0 +1,26 @@
+[package]
+name = "noaa"
+version = "0.1.0"
+edition = "2021"
+license = "GPL-3.0-or-later"
+publish = false
+description = "Manifest-driven client and CLI for NOAA public data APIs"
+build = "build.rs"
+
+[lib]
+name = "noaa"
+path = "src/lib.rs"
+
+[[bin]]
+name = "noaa"
+path = "src/main.rs"
+
+[lints.rust]
+unsafe_code = "forbid"
+
+[dependencies]
+base64 = "0.22"
+noaa_weather_client = "2"
+reqwest = { version = "0.12", default-features = false, features = ["blocking", "json", "rustls-tls"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = { version = "1", features = ["preserve_order"] }

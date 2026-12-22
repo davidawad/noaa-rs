@@ -1,0 +1,12 @@
+{
+  "endpoint_id": "coops.metadata.products",
+  "service": "CO-OPS Metadata API",
+  "sample": {
+    "productList": [
+      {
+        "name": "Water Level",
+        "value": "https://tidesandcurrents.noaa.gov/"
+      }
+    ]
+  }
+}

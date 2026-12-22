@@ -1,0 +1,11 @@
+{
+  "endpoint_id": "weather.alerts.types",
+  "service": "api.weather.gov",
+  "request_path": "/alerts/types",
+  "output_shape": "AlertEventTypes",
+  "sample": {
+    "eventTypes": [
+      "Synthetic Event"
+    ]
+  }
+}

@@ -1,0 +1,58 @@
+[
+  {
+    "id": "swpc.json-product",
+    "service": "SWPC space weather JSON",
+    "method": "GET",
+    "path": "/{path}",
+    "params": [
+      "path"
+    ],
+    "auth": "none",
+    "cadence": "product dependent; updated as issued",
+    "output_shape": "JSON product records; product-specific schema",
+    "terms": "Public NOAA data; credit NOAA SWPC",
+    "example_params": {
+      "path": "products/noaa-planetary-k-index.json"
+    }
+  },
+  {
+    "id": "ndbc.realtime2-file",
+    "service": "NDBC buoy realtime",
+    "method": "GET",
+    "path": "/data/realtime2/{file}",
+    "params": [
+      "file"
+    ],
+    "auth": "none",
+    "cadence": "near real-time; rolling 45-day file",
+    "output_shape": "Plain text NDBC realtime2 product file; extension selects documented product type",
+    "terms": "Public NOAA data; credit NOAA NDBC",
+    "example_params": {
+      "file": "1"
+    }
+  },
+  {
+    "id": "ndbc.station-table",
+    "service": "NDBC station metadata",
+    "method": "GET",
+    "path": "/data/stations/station_table.txt",
+    "params": [],
+    "auth": "none",
+    "cadence": "daily",
+    "output_shape": "Delimited text station metadata table",
+    "terms": "Public NOAA data; credit NOAA NDBC",
+    "example_params": {}
+  },
+  {
+    "id": "disasters.billion-dollar-archive",
+    "service": "NOAA Billion-Dollar Disasters",
+    "method": "GET",
+    "path": "/access/billions/events-US-1980-2024.csv",
+    "params": [],
+    "auth": "none",
+    "cadence": "archived; no updates beyond 2024",
+    "output_shape": "CSV text, archived 1980\u20132024 event dataset",
+    "terms": "Public NOAA data; cite NOAA NCEI Billion-Dollar Disasters",
+    "example_params": {}
+  }
+]

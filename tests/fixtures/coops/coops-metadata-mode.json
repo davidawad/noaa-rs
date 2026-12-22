@@ -1,0 +1,7 @@
+{
+  "endpoint_id": "coops.metadata.mode",
+  "service": "CO-OPS Metadata API",
+  "sample": {
+    "mode": "operational"
+  }
+}

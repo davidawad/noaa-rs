@@ -1,0 +1,11 @@
+{
+  "endpoint_id": "weather.alerts.active.count",
+  "service": "api.weather.gov",
+  "request_path": "/alerts/active/count",
+  "output_shape": "ActiveAlertCounts",
+  "sample": {
+    "total": 1,
+    "land": 1,
+    "marine": 0
+  }
+}

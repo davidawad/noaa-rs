@@ -1,0 +1,7 @@
+{
+  "endpoint_id": "weather.offices.weatherstories.image",
+  "service": "api.weather.gov",
+  "request_path": "/offices/{office}/weatherstories/download/{image_id}",
+  "output_shape": "Image",
+  "sample": "Synthetic NOAA/NWS product body for fixture validation.\n"
+}

@@ -1,0 +1,14 @@
+{
+  "endpoint_id": "weather.glossary.terms",
+  "service": "api.weather.gov",
+  "request_path": "/glossary",
+  "output_shape": "Glossary",
+  "sample": {
+    "glossary": [
+      {
+        "term": "synthetic term",
+        "definition": "Synthetic definition for fixture validation."
+      }
+    ]
+  }
+}

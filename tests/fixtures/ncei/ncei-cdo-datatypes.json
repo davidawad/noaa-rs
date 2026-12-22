@@ -1,0 +1,19 @@
+{
+  "endpoint_id": "ncei.cdo.datatypes",
+  "service": "NCEI CDO v2",
+  "sample": {
+    "metadata": {
+      "resultset": {
+        "offset": 1,
+        "count": 1,
+        "limit": 1
+      }
+    },
+    "results": [
+      {
+        "id": "GHCND",
+        "name": "Daily Summaries"
+      }
+    ]
+  }
+}

@@ -1,0 +1,5 @@
+{
+  "endpoint_id": "ndbc.stations",
+  "service": "NDBC station metadata",
+  "sample": "#YY MM DD hh mm WDIR WSPD\n26 01 01 00 00 180 5.0\n"
+}

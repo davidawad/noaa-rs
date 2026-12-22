@@ -1,0 +1,17 @@
+{
+  "endpoint_id": "coops.data.monthly_mean",
+  "service": "CO-OPS Tides and Currents",
+  "sample": {
+    "metadata": {
+      "id": "8518750",
+      "name": "The Battery"
+    },
+    "data": [
+      {
+        "t": "2026-01-01 00:00",
+        "v": "1.234",
+        "f": "0,0,0,0"
+      }
+    ]
+  }
+}

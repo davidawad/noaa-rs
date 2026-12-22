@@ -1,0 +1,14 @@
+[
+  {
+    "id": "ncei.billion-disasters",
+    "service": "NOAA Billion-Dollar Disasters",
+    "method": "GET",
+    "path": "/access/billions/events-US-1980-2024.csv",
+    "params": [],
+    "auth": "none",
+    "cadence": "updated after qualifying disasters",
+    "output_shape": "CSV text; archived 1980-2024 dataset",
+    "terms": "Public NOAA data; cite NOAA NCEI Billion-Dollar Disasters",
+    "example_params": {}
+  }
+]

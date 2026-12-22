@@ -1,0 +1,13 @@
+{
+  "endpoint_id": "coops.metadata.sensors",
+  "service": "CO-OPS Metadata API",
+  "sample": {
+    "sensorList": [
+      {
+        "status": 1,
+        "sensorID": "A1",
+        "name": "Water level"
+      }
+    ]
+  }
+}

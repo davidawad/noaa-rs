@@ -1,0 +1,9 @@
+{
+  "endpoint_id": "nowcoast.image.export",
+  "service": "nowCOAST GeoServer OGC",
+  "sample": {
+    "content_type": "image/png",
+    "width": 256,
+    "height": 256
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "endpoint_id": "nowcoast.map.query",
+  "service": "nowCOAST GeoServer OGC",
+  "sample": {
+    "features": [],
+    "layer": "weather_radar:conus_base_reflectivity_mosaic"
+  }
+}
