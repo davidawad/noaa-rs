@@ -1,4 +1,10 @@
-# noaa
+# noaa-rs
+
+Call 169 NOAA endpoints (weather, tides, rivers, climate, space weather, buoys) from Rust or the command line.
+
+![Endpoint families covered by the client](docs/showcase/showcase.png)
+
+*Real output; more in [docs/showcase.md](docs/showcase.md).*
 
 `noaa` is a GPL-3.0-or-later Rust client and command line for NOAA data API
 families. It provides one endpoint manifest, a generic JSON-parameter call,
@@ -86,3 +92,11 @@ hazards clients into `nwps` and `coastal_flood`, preserving their reported
 stages, URLs, and point boolean behavior.
 
 Not affiliated with or endorsed by NOAA.
+
+## Related crates
+
+[`noaa_weather_client`](https://crates.io/crates/noaa_weather_client) covers weather.gov and is what this crate uses for it. [`noaa-tides`](https://crates.io/crates/noaa-tides) covers part of the tides API. This crate puts every family behind one endpoint list. Checked on crates.io 2026-12-24.
+
+## License
+
+GPL-3.0-or-later; see [LICENSE](LICENSE).

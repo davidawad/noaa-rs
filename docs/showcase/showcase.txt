@@ -1,0 +1,12 @@
+169 NOAA endpoints
+family    count  example
+coast         2  coast.flood
+coops        45  coops.data.water_level
+disasters     1  disasters.billion-dollar-archive
+ncei         17  ncei.billion-disasters
+ndbc          5  ndbc.api
+nowcoast      4  nowcoast.image.export
+nwps         11  nwps.gauge
+nwps-flood    15  nwps-flood.gauges
+swpc          5  swpc.3-day-forecast
+weather      64  weather.alerts.search
