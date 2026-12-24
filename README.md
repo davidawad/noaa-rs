@@ -26,6 +26,13 @@ documented `token` request header. Responses are JSON when the service returns
 JSON and strings for text or CSV responses. Binary responses include their
 `content_type` and base64-encoded `data`.
 
+## Install
+
+```toml
+[dependencies]
+noaa = { git = "https://github.com/davidawad/noaa-rs", tag = "v0.1.0" }
+```
+
 ## Inventory and terms
 
 | Endpoint ID | Service and coverage | Auth | Terms / limitations |
